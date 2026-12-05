@@ -71,6 +71,12 @@ public final class Examiner {
             }
             parts.add("On the floor: " + String.join(", ", names) + ".");
         }
+        if (floor.terrainAt(p) == edu.towson.cosc442.halls7800.world.Terrain.ALTAR) {
+            int charges = session.shrineChargesAt(p);
+            parts.add(charges > 0
+                    ? "Shrine altar: " + charges + " charge" + (charges == 1 ? "" : "s") + " remain."
+                    : "Shrine altar: dormant.");
+        }
         parts.add("Terrain: " + floor.terrainAt(p).appearance().description() + ".");
         return String.join(" ", parts);
     }

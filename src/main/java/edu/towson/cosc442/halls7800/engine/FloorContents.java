@@ -23,6 +23,29 @@ public class FloorContents {
     private final Map<Position, Trap> traps = new LinkedHashMap<>();
     private final List<Npc> npcs = new ArrayList<>();
     private final Map<Position, Integer> fires = new LinkedHashMap<>();
+    private final Map<Position, Integer> shrineCharges = new LinkedHashMap<>();
+
+    /** Initializes a shrine altar with its starting charges. */
+    public void initializeShrine(Position p, int charges) {
+        if (charges < 0) {
+            throw new IllegalArgumentException("Shrine charges cannot be negative");
+        }
+        shrineCharges.put(Objects.requireNonNull(p, "p"), charges);
+    }
+
+    /** @return charges remaining at a shrine altar, or 0 if the position is not initialized */
+    public int shrineChargesAt(Position p) {
+        return shrineCharges.getOrDefault(p, 0);
+    }
+
+    /** Consumes charges at a shrine altar. */
+    public void consumeShrineCharges(Position p, int amount) {
+        int remaining = shrineChargesAt(p);
+        if (amount < 0 || amount > remaining) {
+            throw new IllegalArgumentException("Cannot consume " + amount + " shrine charges");
+        }
+        shrineCharges.put(p, remaining - amount);
+    }
 
     /** @return the monsters, in the order they were added */
     public List<Monster> monsters() {

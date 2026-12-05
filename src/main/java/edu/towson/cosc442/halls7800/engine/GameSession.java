@@ -8,6 +8,8 @@ import edu.towson.cosc442.halls7800.entity.MonsterType;
 import edu.towson.cosc442.halls7800.entity.Npc;
 import edu.towson.cosc442.halls7800.item.Potion;
 import edu.towson.cosc442.halls7800.item.QuestItem;
+import edu.towson.cosc442.halls7800.item.EquippableItem;
+import edu.towson.cosc442.halls7800.item.Scroll;
 import edu.towson.cosc442.halls7800.progression.AchievementTracker;
 import edu.towson.cosc442.halls7800.progression.Perk;
 import edu.towson.cosc442.halls7800.quest.Quest;
@@ -363,6 +365,57 @@ public class GameSession {
      */
     public void placeItem(Position p, Item item) {
         contents().addItem(p, item);
+    }
+
+    /** @return charges remaining at the shrine altar at this position */
+    public int shrineChargesAt(Position p) {
+        if (floor.terrainAt(p) != Terrain.ALTAR || floor.depth() < 1 || floor.depth() > 9) {
+            return 0;
+        }
+        return contents().shrineChargesAt(p);
+    }
+
+    /**
+     * Applies one drop's shrine effect, if the player is standing on a powered altar.
+     *
+     * @param p position of the dropped item
+     * @param item item being dropped
+     * @return a result message, or {@code null} for a normal drop
+     */
+    public String applyShrineEffect(Position p, Item item) {
+        if (floor.terrainAt(p) != Terrain.ALTAR || floor.depth() < 1 || floor.depth() > 9) {
+            return null;
+        }
+        int charges = shrineChargesAt(p);
+        if (charges < 1) {
+            return null;
+        }
+        if (!identification.isIdentified(item)) {
+            if (item instanceof EquippableItem equippable) {
+                equippable.reveal();
+                contents().consumeShrineCharges(p, 1);
+                return "The shrine reveals " + equippable.describe(identification)
+                        + ", " + (equippable.isCursed() ? "cursed." : "not cursed.");
+            }
+            if (item instanceof Potion potion) {
+                identification.learn(potion.kind());
+                contents().consumeShrineCharges(p, 1);
+                return "The shrine reveals " + potion.describe(identification) + ".";
+            }
+            if (item instanceof Scroll scroll) {
+                identification.learn(scroll.kind());
+                contents().consumeShrineCharges(p, 1);
+                return "The shrine reveals " + scroll.describe(identification) + ".";
+            }
+            return null;
+        }
+        if (item instanceof EquippableItem equippable && equippable.isCursed() && charges >= 2) {
+            equippable.removeCurse();
+            equippable.reveal();
+            contents().consumeShrineCharges(p, 2);
+            return "The shrine lifts the curse. It is now " + equippable.describe(identification) + ".";
+        }
+        return null;
     }
 
     /**
@@ -742,7 +795,13 @@ public class GameSession {
         }
         Floor created = floorSource.createFloor(depth);
         floors.put(depth, created);
-        contentsByDepth.put(depth, floorSource.populate(created));
+        FloorContents contents = floorSource.populate(created);
+        if (depth >= 1 && depth <= 9) {
+            for (Position p : created.positionsOf(Terrain.ALTAR)) {
+                contents.initializeShrine(p, 3);
+            }
+        }
+        contentsByDepth.put(depth, contents);
         return created;
     }
 
