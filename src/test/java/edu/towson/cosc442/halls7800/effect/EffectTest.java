@@ -5,13 +5,13 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-import edu.towson.cosc442.halls7800.entity.Creature;
-import edu.towson.cosc442.halls7800.engine.Actor;
-import edu.towson.cosc442.halls7800.engine.GameSession;
+import org.junit.jupiter.api.Test;
+
 import edu.towson.cosc442.halls7800.combat.AttackProfile;
+import edu.towson.cosc442.halls7800.engine.GameSession;
+import edu.towson.cosc442.halls7800.entity.Creature;
 import edu.towson.cosc442.halls7800.world.Position;
 import edu.towson.cosc442.halls7800.world.Terrain;
-import org.junit.jupiter.api.Test;
 
 class EffectTest {
 
