@@ -2,16 +2,15 @@ package edu.towson.cosc442.halls7800.engine;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Test;
+
 import edu.towson.cosc442.halls7800.entity.Monster;
 import edu.towson.cosc442.halls7800.entity.MonsterType;
 import edu.towson.cosc442.halls7800.entity.Npc;
 import edu.towson.cosc442.halls7800.gen.FixedFloorSource;
+import edu.towson.cosc442.halls7800.world.Direction;
 import edu.towson.cosc442.halls7800.world.Position;
 import edu.towson.cosc442.halls7800.world.Trap;
-import edu.towson.cosc442.halls7800.world.Direction;
-import edu.towson.cosc442.halls7800.engine.MoveCommand;
-import edu.towson.cosc442.halls7800.gen.FixedFloorSource;
-import org.junit.jupiter.api.Test;
 
 class ExaminerTest {
 

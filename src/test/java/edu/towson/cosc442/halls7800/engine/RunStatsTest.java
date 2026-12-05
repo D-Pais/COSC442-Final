@@ -1,11 +1,11 @@
 package edu.towson.cosc442.halls7800.engine;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-import edu.towson.cosc442.halls7800.entity.MonsterType;
 import org.junit.jupiter.api.Test;
+
+import edu.towson.cosc442.halls7800.entity.MonsterType;
 
 class RunStatsTest {
 

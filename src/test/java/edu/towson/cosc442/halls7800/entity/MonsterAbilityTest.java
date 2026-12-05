@@ -1,13 +1,13 @@
 package edu.towson.cosc442.halls7800.entity;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import org.junit.jupiter.api.Test;
 
 import edu.towson.cosc442.halls7800.combat.AttackResult;
 import edu.towson.cosc442.halls7800.engine.GameSession;
 import edu.towson.cosc442.halls7800.gen.FixedFloorSource;
 import edu.towson.cosc442.halls7800.world.Position;
-import org.junit.jupiter.api.Test;
 
 class MonsterAbilityTest {
 
