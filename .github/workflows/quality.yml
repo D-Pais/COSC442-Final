@@ -22,4 +22,5 @@ jobs:
       - name: Build and run the tests
         run: chmod +x mvnw && ./mvnw -B clean test
 
-      # Additional steps can be added here.
+      - name: Run PIT mutation tests
+        run: ./mvnw -B org.pitest:pitest-maven:mutationCoverage
