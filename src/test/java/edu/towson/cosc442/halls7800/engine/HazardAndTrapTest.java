@@ -63,25 +63,88 @@ class HazardAndTrapTest {
 
     @Test
     void trapdoorCannotSkipAliveGuardian() {
-        GameSession game = new GameSession(11L, new FixedFloorSource()
-                .add("Guardian", "########", "#@.....#", "#......#", "########")
-                .add("Below", "########", "#<.....#", "#......#", "########")
-                .add("BelowTwo", "########", "#......#", "#......#", "########")
-                .add("BelowThree", "########", "#......#", "#......#", "########")
-                .add("BelowFour", "########", "#......#", "#......#", "########")
-                .add("BelowFive", "########", "#......#", "#......#", "########")
-                .add("BelowSix", "########", "#......#", "#......#", "########")
-                .add("BelowSeven", "########", "#......#", "#......#", "########")
-                .add("BelowEight", "########", "#......#", "#......#", "########")
-                .add("Sanctum", "########", "#......#", "#......#", "########"), "Ada");
+        GameSession game = new GameSession(11L, guardianFloors(), "Ada");
         Monster hydra = new Monster(MonsterType.SPAGHETTI_HYDRA,
                 new Position(3, 1), false);
         game.addMonster(hydra);
+        int hp = game.player().hp();
 
         Traps.trigger(game, new Trap(Trap.Type.TRAPDOOR, true));
 
         assertEquals(0, game.depth());
+        assertEquals(hp, game.player().hp());
         assertTrue(game.monsters().contains(hydra));
         assertTrue(game.player().isAlive());
+    }
+
+    @Test
+    void trapdoorJamsWithoutDamageAboveGuardian() {
+        GameSession game = new GameSession(11L, guardianFloors(), "Ada");
+        game.changeFloor(2);
+        int hp = game.player().hp();
+
+        Traps.trigger(game, new Trap(Trap.Type.TRAPDOOR, true));
+
+        assertEquals(2, game.depth());
+        assertEquals(hp, game.player().hp());
+        assertEquals("A trapdoor creaks open beneath you, but it is jammed. You take no damage.",
+                game.messages().lastText());
+    }
+
+    @Test
+    void trapdoorJamsWithoutDamageOnGuardianFloor() {
+        GameSession game = new GameSession(11L, guardianFloors(), "Ada");
+        game.changeFloor(3);
+        int hp = game.player().hp();
+
+        Traps.trigger(game, new Trap(Trap.Type.TRAPDOOR, true));
+
+        assertEquals(3, game.depth());
+        assertEquals(hp, game.player().hp());
+    }
+
+    @Test
+    void trapdoorStillFallsAndDamagesAwayFromGuardian() {
+        GameSession game = new GameSession(11L, guardianFloors(), "Ada");
+        game.changeFloor(1);
+        int hp = game.player().hp();
+
+        Traps.trigger(game, new Trap(Trap.Type.TRAPDOOR, true));
+
+        assertEquals(2, game.depth());
+        assertEquals(hp - 3, game.player().hp());
+    }
+
+    @Test
+    void trapdoorJamsWithoutDamageAtDungeonLimit() {
+        FixedFloorSource floors = new FixedFloorSource()
+                .add("Start", "######", "#@...#", "######")
+                .add("One", "######", "#@...#", "######")
+                .add("Two", "######", "#@...#", "######")
+                .add("Three", "######", "#@...#", "######")
+                .add("Limit", "######", "#@...#", "######")
+                .add("Last", "######", "#@...#", "######");
+        GameSession game = new GameSession(11L, floors, "Ada");
+        game.changeFloor(4);
+        int hp = game.player().hp();
+
+        Traps.trigger(game, new Trap(Trap.Type.TRAPDOOR, true));
+
+        assertEquals(4, game.depth());
+        assertEquals(hp, game.player().hp());
+    }
+
+    private static FixedFloorSource guardianFloors() {
+        return new FixedFloorSource()
+                .add("Guardian", "########", "#@.....#", "#......#", "########")
+                .add("Below", "########", "#<.....#", "#......#", "########")
+                .add("BelowTwo", "########", "#@.....#", "#......#", "########")
+                .add("BelowThree", "########", "#@.....#", "#......#", "########")
+                .add("BelowFour", "########", "#......#", "#......#", "########")
+                .add("BelowFive", "########", "#......#", "#......#", "########")
+                .add("BelowSix", "########", "#......#", "#......#", "########")
+                .add("BelowSeven", "########", "#......#", "#......#", "########")
+                .add("BelowEight", "########", "#@.....#", "#......#", "########")
+                .add("Sanctum", "########", "#......#", "#......#", "########");
     }
 }
