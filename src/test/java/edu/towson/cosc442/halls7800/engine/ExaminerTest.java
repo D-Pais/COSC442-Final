@@ -8,6 +8,9 @@ import edu.towson.cosc442.halls7800.entity.Npc;
 import edu.towson.cosc442.halls7800.gen.FixedFloorSource;
 import edu.towson.cosc442.halls7800.world.Position;
 import edu.towson.cosc442.halls7800.world.Trap;
+import edu.towson.cosc442.halls7800.world.Direction;
+import edu.towson.cosc442.halls7800.engine.MoveCommand;
+import edu.towson.cosc442.halls7800.gen.FixedFloorSource;
 import org.junit.jupiter.api.Test;
 
 class ExaminerTest {
@@ -46,5 +49,22 @@ class ExaminerTest {
         String description = Examiner.describeMonster(boss);
         assertTrue(description.contains("Registrar"));
         assertTrue(description.contains("HP"));
+    }
+
+    @Test
+    void examinerReportsShrineChargesAndDormancy() {
+        GameSession powered = new GameSession(22L, new FixedFloorSource()
+                .add("Atrium", "#######", "#@....#", "#######")
+                .add("Shrine", "#######", "#@_...#", "#######"), "Ada");
+        powered.changeFloor(1);
+        Position shrine = powered.player().position().step(Direction.EAST);
+        powered.refreshVisibility();
+        assertTrue(Examiner.describe(powered, shrine).contains("3 charges remain"));
+
+        GameSession dormant = new GameSession(23L, new FixedFloorSource()
+                .add("Atrium", "#######", "#@_..>#", "#######"), "Ada");
+        Position altar = dormant.player().position().step(Direction.EAST);
+        dormant.refreshVisibility();
+        assertTrue(Examiner.describe(dormant, altar).contains("dormant"));
     }
 }
