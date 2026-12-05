@@ -5,3 +5,4 @@ Do not weaken, remove, or disable test methods to make the application code pass
 Changes made to production code should be clearly and concisely identified for later human review, describing the intent and code changes made.
 Do not push or merge changes automatically, except where explicitly requested.
 Any changes made, or new code introduced, to test classes or production code should follow the same style as the existing code. Example: if existing JUnit test classes use a setup/teardown structure, potential new test classes should too.
+Any added tests should reflect intended behaviour, based primarily on documentation but without discounting common sense, and should not be written to accomodate existing behaviour.
