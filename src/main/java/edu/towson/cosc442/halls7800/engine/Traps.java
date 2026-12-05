@@ -3,6 +3,7 @@ package edu.towson.cosc442.halls7800.engine;
 import edu.towson.cosc442.halls7800.effect.EffectType;
 import edu.towson.cosc442.halls7800.entity.Monster;
 import edu.towson.cosc442.halls7800.entity.Player;
+import edu.towson.cosc442.halls7800.gen.ResidentPlacer;
 import edu.towson.cosc442.halls7800.util.RandomStream;
 import edu.towson.cosc442.halls7800.util.Rng;
 import edu.towson.cosc442.halls7800.world.Direction;
@@ -70,12 +71,19 @@ public final class Traps {
                 session.message("The floor glows and the room shifts around you!");
             }
             case TRAPDOOR -> {
-                int damage = player.takeDamage(3);
-                if (player.isAlive() && depth < session.deepestDepth() - 1) {
-                    session.message("The floor gives way beneath you! You fall, taking " + damage + " damage.");
-                    session.changeFloor(depth + 1);
+                boolean guardianSeal = session.livingBoss() != null
+                        || ResidentPlacer.bossFor(depth) != null
+                        || ResidentPlacer.bossFor(depth + 1) != null;
+                if (guardianSeal || depth >= session.deepestDepth() - 1) {
+                    session.message("A trapdoor creaks open beneath you, but it is jammed. You take no damage.");
                 } else {
-                    session.message("A trapdoor creaks open beneath you, but it is jammed. You take " + damage + " damage.");
+                    int damage = player.takeDamage(3);
+                    if (player.isAlive()) {
+                        session.message("The floor gives way beneath you! You fall, taking " + damage + " damage.");
+                        session.changeFloor(depth + 1);
+                    } else {
+                        session.message("The floor gives way beneath you! You take " + damage + " damage.");
+                    }
                 }
             }
             case SNARE -> {
