@@ -7,7 +7,12 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import edu.towson.cosc442.halls7800.engine.Difficulty;
 import edu.towson.cosc442.halls7800.engine.FloorContents;
 import edu.towson.cosc442.halls7800.engine.GameSession;
+import edu.towson.cosc442.halls7800.item.Item;
 import edu.towson.cosc442.halls7800.world.Floor;
+import edu.towson.cosc442.halls7800.world.Position;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
 import org.junit.jupiter.api.Test;
 
 class SourceTest {
@@ -36,6 +41,24 @@ class SourceTest {
         assertEquals("The Sanctum", source.createFloor(10).name());
         assertThrows(IllegalArgumentException.class, () -> source.createFloor(-1));
         assertThrows(IllegalArgumentException.class, () -> source.createFloor(11));
+    }
+
+    @Test
+    void difficultyUpdatesAffectOnlyNewProceduralFloorContents() {
+        ProceduralFloorSource source = new ProceduralFloorSource(42L, Difficulty.FRESHMAN);
+        FloorContents existingContents = source.populate(source.createFloor(1));
+        List<Integer> existingMonsterHp = existingContents.monsters().stream()
+                .map(monster -> monster.hp())
+                .toList();
+        Map<Position, List<Item>> existingItems = new HashMap<>();
+        existingContents.piles().forEach((position, pile) -> existingItems.put(position, List.copyOf(pile)));
+
+        source.updateDifficulty(Difficulty.GRADUATE);
+        assertEquals(existingMonsterHp, existingContents.monsters().stream().map(monster -> monster.hp()).toList());
+        assertEquals(existingItems, existingContents.piles());
+
+        FloorContents newContents = source.populate(source.createFloor(1));
+        assertTrue(newContents.monsters().size() > existingContents.monsters().size());
     }
 
     @Test

@@ -53,12 +53,18 @@ import java.util.TreeMap;
  * }</pre>
  *
  * <p>The session has no dependency on any user-interface library. Everything it does is driven
- * by {@link #submit(Command)}, so the same seed and commands reproduce a run.
+ * by {@link #submit(Command)}, so the same seed, source, starting name, starting difficulty and
+ * commands reproduce a run.
  */
 public class GameSession {
 
+    private static final String DROPOUT_SUFFIX = "The Dropout";
+    private static final String FLUNKIE_SUFFIX = "The Flunkie";
+
     private final long seed;
     private final FloorSource floorSource;
+    private final String startingPlayerName;
+    private final Difficulty startingDifficulty;
     private final Map<Integer, Floor> floors = new TreeMap<>();
     private final Player player;
     private final TurnScheduler scheduler = new TurnScheduler();
@@ -69,7 +75,8 @@ public class GameSession {
     private final ItemGenerator itemGenerator = new ItemGenerator();
     private final Identification identification;
     private final QuestLog quests = new QuestLog();
-    private final Difficulty difficulty;
+    private Difficulty difficulty;
+    private int diplomaLessExitAttempts;
     private final RunStats stats = new RunStats();
     private final List<String> recording = new ArrayList<>();
     private final AchievementTracker achievements = new AchievementTracker();
@@ -86,7 +93,7 @@ public class GameSession {
     /**
      * Starts a new run in the Atrium.
      *
-     * @param seed the run seed; the same seed and commands reproduce the same run
+     * @param seed the run seed; the same seed, player name and commands reproduce the same run
      * @param floorSource supplies each floor on first visit
      * @param playerName the adventurer's name
      */
@@ -97,18 +104,21 @@ public class GameSession {
     /**
      * Starts a new run in the first floor of the source (normally the Atrium).
      *
-     * @param seed the run seed; the same seed, difficulty and commands reproduce the same run
+     * @param seed the run seed; the same seed, player name, difficulty and commands reproduce the
+     *        same run
      * @param floorSource supplies each floor on first visit
      * @param playerName the adventurer's name
      * @param difficulty how hard the run is
      */
     public GameSession(long seed, FloorSource floorSource, String playerName, Difficulty difficulty) {
         this.seed = seed;
-        this.difficulty = Objects.requireNonNull(difficulty, "difficulty");
+        this.startingPlayerName = Objects.requireNonNull(playerName, "playerName");
+        this.startingDifficulty = Objects.requireNonNull(difficulty, "difficulty");
+        this.difficulty = difficulty;
         this.floorSource = Objects.requireNonNull(floorSource, "floorSource");
         this.identification = new Identification(rng(RandomStream.IDENTIFY));
         this.floor = obtainFloor(GameRules.HUB_DEPTH);
-        this.player = new Player(playerName, floor.entrance());
+        this.player = new Player(startingPlayerName, floor.entrance());
         giveStartingKit();
         quests.get(Quest.Id.DIPLOMA).start();
         if (difficulty.bonusHp() != 0) {
@@ -507,6 +517,62 @@ public class GameSession {
         return difficulty;
     }
 
+    /** @return the difficulty selected at the start of this run */
+    public Difficulty startingDifficulty() {
+        return startingDifficulty;
+    }
+
+    /** @return the adventurer's name before any in-run titles were added */
+    public String startingPlayerName() {
+        return startingPlayerName;
+    }
+
+    /**
+     * Records an attempt to leave the Atrium without the Diploma.
+     *
+     * @return the rejection message, or {@code null} if the attempt ended the run
+     */
+    String diplomaLessExitAttempt() {
+        diplomaLessExitAttempts++;
+        if (diplomaLessExitAttempts < 5) {
+            return "You will not leave the Halls without the Diploma.";
+        }
+        diplomaLessExitAttempts = 0;
+
+        String currentName = player.name().stripTrailing();
+        if (hasSuffix(currentName, FLUNKIE_SUFFIX)) {
+            stats.setCauseOfDeath("flunked out of Towson University");
+            endGame(GamePhase.DEAD, "You flunked out of Towson University. Your quest ends here.");
+            return null;
+        }
+
+        Difficulty previousDifficulty = difficulty;
+        difficulty = difficulty.harder();
+        floorSource.updateDifficulty(difficulty);
+        if (hasSuffix(currentName, DROPOUT_SUFFIX)) {
+            currentName = currentName.substring(0, currentName.length() - DROPOUT_SUFFIX.length())
+                    .stripTrailing();
+            player.setName(appendTitle(currentName, FLUNKIE_SUFFIX));
+        } else {
+            player.setName(appendTitle(currentName, DROPOUT_SUFFIX));
+        }
+
+        String difficultyMessage = difficulty == previousDifficulty
+                ? "The Halls cannot grow more difficult."
+                : "The Halls have become " + difficulty.title() + " difficulty.";
+        return "You will not leave the Halls without the Diploma. You are now " + player.name()
+                + ". " + difficultyMessage;
+    }
+
+    private static boolean hasSuffix(String name, String suffix) {
+        return name.length() >= suffix.length()
+                && name.regionMatches(true, name.length() - suffix.length(), suffix, 0, suffix.length());
+    }
+
+    private static String appendTitle(String name, String title) {
+        return name.isEmpty() ? title : name + " " + title;
+    }
+
     /** @return statistics collected so far */
     public RunStats stats() {
         return stats;
@@ -514,8 +580,8 @@ public class GameSession {
 
     /**
      * Every action the player has taken, as tokens (see {@link CommandCodec}). Replaying these
-     * tokens on a new session with the same seed, floor source, name and difficulty reproduces
-     * this run exactly; saved games work this way.
+     * tokens on a new session with the same seed, floor source, starting name and starting
+     * difficulty reproduces this run exactly; saved games work this way.
      *
      * @return the recorded tokens, oldest first
      */

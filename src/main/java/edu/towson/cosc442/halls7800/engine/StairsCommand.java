@@ -65,7 +65,7 @@ public final class StairsCommand implements Command {
             }
             if (depth == GameRules.HUB_DEPTH) {
                 if (QuestLog.countQuestItems(session.player().inventory(), QuestItem.Kind.DIPLOMA) == 0) {
-                    return CommandResult.rejected("You will not leave the Halls without the Diploma.");
+                    return CommandResult.rejected(session.diplomaLessExitAttempt());
                 }
                 session.quests().update(session);
                 session.quests().get(Quest.Id.DIPLOMA).complete();
