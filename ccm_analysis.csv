@@ -1,1046 +1,1044 @@
-Path, File, Function, CCM, Complexity
-app, HallsApp.java, start, 3, Low
-app, HallsApp.java, newGame, 1, Low
-app, HallsApp.java, tutorial, 1, Low
-app, HallsApp.java, continueGame, 2, Low
-app, HallsApp.java, quit, 1, Low
-app, HallsApp.java, stop, 1, Low
-app, HallsApp.java, quitToTitle, 4, Low
-app, HallsApp.java, runFinished, 4, Low
-app, HallsApp.java, showTitle, 2, Low
-app, HallsApp.java, showGame, 1, Low
-app, HallsApp.java, setScreen, 2, Low
-app, HallsApp.java, rememberChoices, 1, Low
-app, HallsApp.java, recordAchievements, 2, Low
-app, HallsApp.java, saveIfInProgress, 5, Low
-app, HallsApp.java, save, 2, Low
-app, HallsApp.java, parseSeed, 5, Low
-app, Launcher.java, Launcher, 1, Low
-app, Launcher.java, main, 1, Low
-app, ReplayTool.java, ReplayTool, 1, Low
-app, ReplayTool.java, main, 1, Low
-app, ReplayTool.java, run, 10, Low
-app, ReplayTool.java, printSummary, 3, Low
-app, ReplayTool.java, renderMap, 3, Low
-combat, AttackProfile.java, basic, 1, Low
-combat, AttackProfile.java, withAccuracyBonus, 1, Low
-combat, AttackResult.java, miss, 1, Low
-combat, Combat.java, Combat, 1, Low
-combat, Combat.java, attack, 3, Low
-combat, CombatResolver.java, CombatResolver, 1, Low
-combat, CombatResolver.java, hitChance, 1, Low
-combat, CombatResolver.java, resolve, 14, Medium
-combat, DamageType.java, reducedByArmor, 1, Low
-effect, EffectManager.java, apply, 11, Medium
-effect, EffectManager.java, tick, 10, Low
-effect, EffectManager.java, modifyActionCost, 3, Low
-effect, EffectManager.java, accuracyModifier, 2, Low
-effect, EffectManager.java, damagePercent, 2, Low
-effect, EffectManager.java, absorb, 4, Low
-effect, EffectManager.java, has, 1, Low
-effect, EffectManager.java, magnitude, 2, Low
-effect, EffectManager.java, remaining, 2, Low
-effect, EffectManager.java, remove, 1, Low
-effect, EffectManager.java, cureHarmful, 1, Low
-effect, EffectManager.java, clear, 1, Low
-effect, EffectManager.java, active, 2, Low
-effect, EffectManager.java, isEmpty, 1, Low
-effect, EffectType.java, adjective, 1, Low
-effect, EffectType.java, endPhrase, 1, Low
-effect, EffectType.java, stacking, 1, Low
-effect, EffectType.java, isHarmful, 1, Low
-effect, EffectType.java, displayName, 1, Low
-effect, StatusEffect.java, StatusEffect, 2, Low
-effect, StatusEffect.java, type, 1, Low
-effect, StatusEffect.java, remaining, 1, Low
-effect, StatusEffect.java, magnitude, 1, Low
-effect, StatusEffect.java, setRemaining, 1, Low
-effect, StatusEffect.java, setMagnitude, 1, Low
-effect, StatusEffect.java, countDown, 1, Low
-effect, StatusEffect.java, toString, 2, Low
-engine, Actor.java, isActive, 1, Low
-engine, Actor.java, nextTurn, 1, Low
-engine, Actor.java, setNextTurn, 1, Low
-engine, Actor.java, sequence, 1, Low
-engine, Actor.java, setSequence, 1, Low
-engine, AsciiRenderer.java, AsciiRenderer, 1, Low
-engine, AsciiRenderer.java, render, 1, Low
-engine, CloseDoorCommand.java, CloseDoorCommand, 1, Low
-engine, CloseDoorCommand.java, nearest, 1, Low
-engine, CloseDoorCommand.java, encode, 2, Low
-engine, CloseDoorCommand.java, execute, 8, Low
-engine, CommandCodec.java, CommandCodec, 1, Low
-engine, CommandCodec.java, decode, 15, Medium
-engine, CommandCodec.java, apply, 6, Low
-engine, CommandResult.java, CommandResult, 5, Low
-engine, Difficulty.java, title, 1, Low
-engine, Difficulty.java, description, 1, Low
-engine, Difficulty.java, bonusHp, 1, Low
-engine, Difficulty.java, extraMonsterGroups, 1, Low
-engine, Difficulty.java, monsterHpPercent, 1, Low
-engine, Difficulty.java, extraHealingPotions, 1, Low
-engine, Difficulty.java, scorePercent, 1, Low
-engine, Difficulty.java, easier, 2, Low
-engine, Difficulty.java, harder, 2, Low
-engine, DropCommand.java, encode, 1, Low
-engine, DropCommand.java, execute, 7, Low
-engine, EventBus.java, subscribe, 1, Low
-engine, EventBus.java, unsubscribe, 1, Low
-engine, EventBus.java, publish, 2, Low
-engine, EventBus.java, listenerCount, 1, Low
-engine, Examiner.java, Examiner, 1, Low
-engine, Examiner.java, describe, 14, Medium
-engine, Examiner.java, describeMonster, 13, Medium
-engine, Examiner.java, describeNpc, 11, Medium
-engine, Examiner.java, effectsOf, 3, Low
-engine, Examiner.java, withArticle, 1, Low
-engine, Examiner.java, capitalize, 2, Low
-engine, FloorContents.java, monsters, 1, Low
-engine, FloorContents.java, addMonster, 1, Low
-engine, FloorContents.java, removeMonster, 1, Low
-engine, FloorContents.java, monsterAt, 3, Low
-engine, FloorContents.java, addItem, 4, Low
-engine, FloorContents.java, itemsAt, 2, Low
-engine, FloorContents.java, removeItem, 4, Low
-engine, FloorContents.java, addTrap, 1, Low
-engine, FloorContents.java, trapAt, 1, Low
-engine, FloorContents.java, addNpc, 1, Low
-engine, FloorContents.java, npcs, 1, Low
-engine, FloorContents.java, npcAt, 3, Low
-engine, FloorContents.java, addFire, 2, Low
-engine, FloorContents.java, fireAt, 1, Low
-engine, FloorContents.java, removeFire, 1, Low
-engine, FloorContents.java, itemStackCount, 2, Low
-engine, GameEvent.java, GameEvent, 1, Low
-engine, GameRules.java, GameRules, 1, Low
-engine, GameSession.java, GameSession, 1, Low
-engine, GameSession.java, GameSession, 3, Low
-engine, GameSession.java, submit, 6, Low
-engine, GameSession.java, endPlayerTurn, 9, Low
-engine, GameSession.java, monsters, 1, Low
-engine, GameSession.java, contents, 1, Low
-engine, GameSession.java, contentsOf, 1, Low
-engine, GameSession.java, monsterAt, 1, Low
-engine, GameSession.java, isOccupied, 5, Low
-engine, GameSession.java, addMonster, 3, Low
-engine, GameSession.java, killMonster, 16, Medium
-engine, GameSession.java, playerKilled, 1, Low
-engine, GameSession.java, moveCreature, 5, Low
-engine, GameSession.java, collectGoldAndLook, 5, Low
-engine, GameSession.java, itemsAt, 1, Low
-engine, GameSession.java, placeItem, 1, Low
-engine, GameSession.java, describe, 1, Low
-engine, GameSession.java, identification, 1, Low
-engine, GameSession.java, itemGenerator, 1, Low
-engine, GameSession.java, companion, 1, Low
-engine, GameSession.java, isCompanionResting, 1, Low
-engine, GameSession.java, recruitCompanion, 3, Low
-engine, GameSession.java, companionKnockedOut, 2, Low
-engine, GameSession.java, placeCompanionNear, 7, Low
-engine, GameSession.java, achievements, 1, Low
-engine, GameSession.java, difficulty, 1, Low
-engine, GameSession.java, stats, 1, Low
-engine, GameSession.java, recording, 1, Low
-engine, GameSession.java, isTutorial, 1, Low
-engine, GameSession.java, quests, 1, Low
-engine, GameSession.java, visitedFloor, 1, Low
-engine, GameSession.java, npcAt, 1, Low
-engine, GameSession.java, livingBoss, 4, Low
-engine, GameSession.java, shop, 2, Low
-engine, GameSession.java, openShop, 1, Low
-engine, GameSession.java, closeShop, 2, Low
-engine, GameSession.java, isShopOpen, 1, Low
-engine, GameSession.java, buy, 2, Low
-engine, GameSession.java, sell, 3, Low
-engine, GameSession.java, choosePerk, 2, Low
-engine, GameSession.java, giveStartingKit, 6, Low
-engine, GameSession.java, reportEffects, 3, Low
-engine, GameSession.java, messageIfVisible, 2, Low
-engine, GameSession.java, scheduleMonstersOnCurrentFloor, 2, Low
-engine, GameSession.java, changeFloor, 9, Low
-engine, GameSession.java, endGame, 2, Low
-engine, GameSession.java, refreshVisibility, 2, Low
-engine, GameSession.java, message, 2, Low
-engine, GameSession.java, signal, 1, Low
-engine, GameSession.java, publish, 1, Low
-engine, GameSession.java, rng, 1, Low
-engine, GameSession.java, setRng, 1, Low
-engine, GameSession.java, obtainFloor, 2, Low
-engine, GameSession.java, render, 1, Low
-engine, GameSession.java, seed, 1, Low
-engine, GameSession.java, player, 1, Low
-engine, GameSession.java, floor, 1, Low
-engine, GameSession.java, currentFloor, 1, Low
-engine, GameSession.java, depth, 1, Low
-engine, GameSession.java, deepestReached, 1, Low
-engine, GameSession.java, deepestDepth, 1, Low
-engine, GameSession.java, visitedDepths, 1, Low
-engine, GameSession.java, phase, 1, Low
-engine, GameSession.java, turn, 1, Low
-engine, GameSession.java, scheduler, 1, Low
-engine, GameSession.java, events, 1, Low
-engine, GameSession.java, messages, 1, Low
-engine, GameSession.java, sightRadius, 1, Low
-engine, GameSession.java, setSightRadius, 2, Low
-engine, Hazards.java, Hazards, 1, Low
-engine, Hazards.java, ignite, 3, Low
-engine, Hazards.java, tick, 11, Medium
-engine, Hazards.java, enter, 3, Low
-engine, Hazards.java, igniteUnderBurningCreatures, 4, Low
-engine, Hazards.java, creatureAt, 4, Low
-engine, MessageLog.java, Entry, 2, Low
-engine, MessageLog.java, MessageLog, 2, Low
-engine, MessageLog.java, add, 7, Low
-engine, MessageLog.java, recent, 1, Low
-engine, MessageLog.java, all, 1, Low
-engine, MessageLog.java, lastText, 2, Low
-engine, MessageLog.java, size, 1, Low
-engine, MoveCommand.java, encode, 1, Low
-engine, MoveCommand.java, execute, 20, Medium
-engine, MoveCommand.java, unlock, 7, Low
-engine, MoveCommand.java, openVault, 1, Low
-engine, MoveCommand.java, openDoor, 2, Low
-engine, MoveCommand.java, arrivalMessage, 4, Low
-engine, PickUpCommand.java, encode, 1, Low
-engine, PickUpCommand.java, execute, 6, Low
-engine, RunStats.java, recordKill, 1, Low
-engine, RunStats.java, totalKills, 2, Low
-engine, RunStats.java, addDamageDealt, 1, Low
-engine, RunStats.java, addDamageTaken, 1, Low
-engine, RunStats.java, recordPotion, 1, Low
-engine, RunStats.java, recordScroll, 1, Low
-engine, RunStats.java, addGoldCollected, 1, Low
-engine, RunStats.java, recordTrap, 1, Low
-engine, RunStats.java, recordBoss, 1, Low
-engine, RunStats.java, setCauseOfDeath, 1, Low
-engine, RunStats.java, damageDealt, 1, Low
-engine, RunStats.java, damageTaken, 1, Low
-engine, RunStats.java, potionsDrunk, 1, Low
-engine, RunStats.java, scrollsRead, 1, Low
-engine, RunStats.java, goldCollected, 1, Low
-engine, RunStats.java, trapsTriggered, 1, Low
-engine, RunStats.java, bossesDefeated, 1, Low
-engine, RunStats.java, causeOfDeath, 1, Low
-engine, SearchCommand.java, encode, 1, Low
-engine, SearchCommand.java, execute, 2, Low
-engine, StairsCommand.java, StairsCommand, 1, Low
-engine, StairsCommand.java, descend, 1, Low
-engine, StairsCommand.java, ascend, 1, Low
-engine, StairsCommand.java, isDown, 1, Low
-engine, StairsCommand.java, encode, 2, Low
-engine, StairsCommand.java, execute, 10, Low
-engine, ThrowCommand.java, encode, 1, Low
-engine, ThrowCommand.java, execute, 7, Low
-engine, ThrowCommand.java, nearestTarget, 6, Low
-engine, Traps.java, Traps, 1, Low
-engine, Traps.java, trigger, 14, Medium
-engine, Traps.java, teleportPlayer, 6, Low
-engine, Traps.java, search, 1, Low
-engine, Traps.java, passiveSearch, 1, Low
-engine, Traps.java, searchAround, 7, Low
-engine, TurnScheduler.java, now, 1, Low
-engine, TurnScheduler.java, add, 3, Low
-engine, TurnScheduler.java, remove, 1, Low
-engine, TurnScheduler.java, contains, 1, Low
-engine, TurnScheduler.java, actors, 1, Low
-engine, TurnScheduler.java, clearExcept, 1, Low
-engine, TurnScheduler.java, spend, 2, Low
-engine, TurnScheduler.java, delay, 2, Low
-engine, TurnScheduler.java, peekNext, 6, Low
-engine, TurnScheduler.java, runUntil, 8, Low
-engine, TurnScheduler.java, reschedule, 2, Low
-engine, UseItemCommand.java, encode, 1, Low
-engine, UseItemCommand.java, execute, 12, Medium
-engine, UseItemCommand.java, toggleWeapon, 4, Low
-engine, UseItemCommand.java, toggleArmor, 4, Low
-engine, UseItemCommand.java, equipMessage, 4, Low
-engine, UseItemCommand.java, drink, 14, Medium
-engine, UseItemCommand.java, read, 10, Low
-engine, UseItemCommand.java, introspect, 3, Low
-engine, UseItemCommand.java, refactor, 5, Low
-engine, UseItemCommand.java, debug, 5, Low
-engine, UseItemCommand.java, contextSwitch, 5, Low
-engine, UseItemCommand.java, codeReview, 4, Low
-engine, UseItemCommand.java, eat, 2, Low
-engine, UseItemCommand.java, name, 1, Low
-engine, WaitCommand.java, encode, 1, Low
-engine, WaitCommand.java, execute, 1, Low
-engine, WandZapper.java, WandZapper, 1, Low
-engine, WandZapper.java, zap, 11, Medium
-engine, WandZapper.java, applyBolt, 3, Low
-engine, WandZapper.java, nearestTarget, 6, Low
-entity, BossAi.java, BossAi, 1, Low
-entity, BossAi.java, thresholds, 4, Low
-entity, BossAi.java, checkPhases, 3, Low
-entity, BossAi.java, enterPhase, 6, Low
-entity, BossAi.java, registrarPhase, 3, Low
-entity, BossAi.java, summon, 5, Low
-entity, BossAi.java, teleportAway, 5, Low
-entity, Companion.java, Companion, 1, Low
-entity, Companion.java, syncLevel, 2, Low
-entity, Companion.java, level, 1, Low
-entity, Companion.java, accuracy, 1, Low
-entity, Companion.java, meleeAttack, 1, Low
-entity, Companion.java, subject, 1, Low
-entity, Companion.java, object, 1, Low
-entity, Companion.java, kills, 1, Low
-entity, Companion.java, recordKill, 1, Low
-entity, Companion.java, regenerate, 2, Low
-entity, Companion.java, act, 1, Low
-entity, CompanionAi.java, CompanionAi, 1, Low
-entity, CompanionAi.java, takeTurn, 7, Low
-entity, CompanionAi.java, adjacentEnemy, 5, Low
-entity, CompanionAi.java, nearestAwakeEnemy, 6, Low
-entity, CompanionAi.java, step, 5, Low
-entity, Creature.java, Creature, 2, Low
-entity, Creature.java, name, 1, Low
-entity, Creature.java, position, 1, Low
-entity, Creature.java, setPosition, 1, Low
-entity, Creature.java, hp, 1, Low
-entity, Creature.java, maxHp, 1, Low
-entity, Creature.java, setMaxHp, 2, Low
-entity, Creature.java, isAlive, 1, Low
-entity, Creature.java, isActive, 1, Low
-entity, Creature.java, takeDamage, 1, Low
-entity, Creature.java, heal, 1, Low
-entity, Creature.java, setBaseAccuracy, 1, Low
-entity, Creature.java, setBaseEvasion, 1, Low
-entity, Creature.java, setBaseArmor, 1, Low
-entity, Creature.java, setBaseActionCost, 2, Low
-entity, Creature.java, accuracy, 1, Low
-entity, Creature.java, evasion, 2, Low
-entity, Creature.java, armor, 1, Low
-entity, Creature.java, actionCost, 1, Low
-entity, Creature.java, baseActionCost, 1, Low
-entity, Creature.java, rangedAttack, 1, Low
-entity, Creature.java, isImmuneTo, 1, Low
-entity, Creature.java, isAsleep, 1, Low
-entity, Creature.java, isHelpless, 2, Low
-entity, Creature.java, effects, 1, Low
-entity, Creature.java, isPlayer, 1, Low
-entity, Creature.java, subject, 2, Low
-entity, Creature.java, object, 2, Low
-entity, Creature.java, verb, 9, Low
-entity, Creature.java, toString, 1, Low
-entity, Monster.java, Monster, 3, Low
-entity, Monster.java, type, 1, Low
-entity, Monster.java, state, 1, Low
-entity, Monster.java, setState, 2, Low
-entity, Monster.java, alert, 3, Low
-entity, Monster.java, isAsleep, 1, Low
-entity, Monster.java, meleeAttack, 1, Low
-entity, Monster.java, rangedAttack, 1, Low
-entity, Monster.java, isImmuneTo, 4, Low
-entity, Monster.java, lastKnownPlayerPosition, 1, Low
-entity, Monster.java, setLastKnownPlayerPosition, 1, Low
-entity, Monster.java, wanderTarget, 1, Low
-entity, Monster.java, setWanderTarget, 1, Low
-entity, Monster.java, frighten, 1, Low
-entity, Monster.java, fearTurns, 1, Low
-entity, Monster.java, countDownFear, 2, Low
-entity, Monster.java, generation, 1, Low
-entity, Monster.java, setGeneration, 1, Low
-entity, Monster.java, incrementGeneration, 1, Low
-entity, Monster.java, stolenGold, 1, Low
-entity, Monster.java, setStolenGold, 1, Low
-entity, Monster.java, bossPhase, 1, Low
-entity, Monster.java, advanceBossPhase, 1, Low
-entity, Monster.java, isBoss, 1, Low
-entity, Monster.java, turnsFleeing, 1, Low
-entity, Monster.java, countFleeingTurn, 1, Low
-entity, Monster.java, act, 1, Low
-entity, MonsterAbilities.java, MonsterAbilities, 1, Low
-entity, MonsterAbilities.java, afterHit, 6, Low
-entity, MonsterAbilities.java, afterHittingPlayer, 6, Low
-entity, MonsterAbilities.java, split, 4, Low
-entity, MonsterAi.java, MonsterAi, 1, Low
-entity, MonsterAi.java, takeTurn, 21, High
-entity, MonsterAi.java, canSee, 2, Low
-entity, MonsterAi.java, wakes, 4, Low
-entity, MonsterAi.java, shouldFlee, 2, Low
-entity, MonsterAi.java, hunt, 15, Medium
-entity, MonsterAi.java, wander, 6, Low
-entity, MonsterAi.java, pickWanderTarget, 6, Low
-entity, MonsterAi.java, flee, 10, Low
-entity, MonsterAi.java, randomlyStumbles, 4, Low
-entity, MonsterAi.java, stepRandomly, 5, Low
-entity, MonsterAi.java, stepToward, 5, Low
-entity, MonsterAi.java, canStrike, 1, Low
-entity, MonsterType.java, traits, 1, Low
-entity, MonsterType.java, has, 1, Low
-entity, MonsterType.java, appearsAt, 2, Low
-entity, MonsterType.java, meleeProfile, 2, Low
-entity, MonsterType.java, rangedProfile, 2, Low
-entity, MonsterType.java, displayName, 1, Low
-entity, MonsterType.java, glyph, 1, Low
-entity, MonsterType.java, color, 1, Low
-entity, MonsterType.java, maxHp, 1, Low
-entity, MonsterType.java, accuracy, 1, Low
-entity, MonsterType.java, evasion, 1, Low
-entity, MonsterType.java, armor, 1, Low
-entity, MonsterType.java, actionCost, 1, Low
-entity, MonsterType.java, experience, 1, Low
-entity, MonsterType.java, minDepth, 1, Low
-entity, MonsterType.java, maxDepth, 1, Low
-entity, MonsterType.java, spawnWeight, 1, Low
-entity, MonsterType.java, range, 1, Low
-entity, MonsterType.java, description, 1, Low
-entity, Npc.java, displayName, 1, Low
-entity, Npc.java, glyph, 1, Low
-entity, Npc.java, color, 1, Low
-entity, Npc.java, isPerson, 1, Low
-entity, Npc.java, Npc, 1, Low
-entity, Npc.java, Npc, 1, Low
-entity, Npc.java, text, 1, Low
-entity, Npc.java, role, 1, Low
-entity, Npc.java, subject, 2, Low
-entity, Npc.java, object, 2, Low
-entity, Npc.java, meleeAttack, 1, Low
-entity, Npc.java, takeDamage, 1, Low
-entity, Npc.java, act, 1, Low
-entity, Player.java, Player, 1, Low
-entity, Player.java, isPlayer, 1, Low
-entity, Player.java, accuracy, 5, Low
-entity, Player.java, evasion, 4, Low
-entity, Player.java, armor, 2, Low
-entity, Player.java, meleeAttack, 5, Low
-entity, Player.java, thrownDamageBonus, 2, Low
-entity, Player.java, attackCost, 2, Low
-entity, Player.java, inventory, 1, Low
-entity, Player.java, weapon, 1, Low
-entity, Player.java, wornArmor, 1, Low
-entity, Player.java, setWeapon, 3, Low
-entity, Player.java, setWornArmor, 3, Low
-entity, Player.java, isEquipped, 3, Low
-entity, Player.java, gold, 1, Low
-entity, Player.java, addGold, 2, Low
-entity, Player.java, spendGold, 3, Low
-entity, Player.java, satiety, 1, Low
-entity, Player.java, hunger, 4, Low
-entity, Player.java, eat, 1, Low
-entity, Player.java, tickHunger, 10, Low
-entity, Player.java, naturalRegeneration, 4, Low
-entity, Player.java, experience, 1, Low
-entity, Player.java, addExperience, 2, Low
-entity, Player.java, gainExperience, 4, Low
-entity, Player.java, offerPerks, 4, Low
-entity, Player.java, choosePerk, 4, Low
-entity, Player.java, perkChoices, 1, Low
-entity, Player.java, hasPerk, 1, Low
-entity, Player.java, perks, 1, Low
-entity, Player.java, level, 1, Low
-entity, Player.java, kills, 1, Low
-entity, Player.java, recordKill, 1, Low
-entity, Player.java, act, 1, Low
-gen, CorridorCarver.java, connect, 2, Low
-gen, CorridorCarver.java, spanningTree, 8, Low
-gen, CorridorCarver.java, addLoops, 8, Low
-gen, CorridorCarver.java, hasEdge, 6, Low
-gen, CorridorCarver.java, carve, 2, Low
-gen, CorridorCarver.java, carveLine, 5, Low
-gen, CorridorCarver.java, placeDoors, 6, Low
-gen, CorridorCarver.java, isProperDoorway, 4, Low
-gen, DungeonGenerator.java, generate, 5, Low
-gen, DungeonGenerator.java, attempt, 2, Low
-gen, DungeonGenerator.java, fallback, 3, Low
-gen, DungeonGenerator.java, lastAttempts, 1, Low
-gen, DungeonGenerator.java, lastUsedFallback, 1, Low
-gen, FixedFloorSource.java, add, 1, Low
-gen, FixedFloorSource.java, createFloor, 4, Low
-gen, FixedFloorSource.java, deepestDepth, 1, Low
-gen, FixedLayouts.java, FixedLayouts, 1, Low
-gen, FloorValidator.java, validate, 16, Medium
-gen, FloorValidator.java, checkBorder, 3, Low
-gen, FloorValidator.java, checkEdge, 3, Low
-gen, GameFactory.java, GameFactory, 1, Low
-gen, GameFactory.java, newGame, 1, Low
-gen, GameFactory.java, newGame, 1, Low
-gen, GameFactory.java, newTutorial, 1, Low
-gen, GameFactory.java, newGame, 1, Low
-gen, LootPlacer.java, itemCount, 1, Low
-gen, LootPlacer.java, place, 15, Medium
-gen, LootPlacer.java, freeSpot, 4, Low
-gen, MonsterPopulator.java, groupCount, 1, Low
-gen, MonsterPopulator.java, tableFor, 3, Low
-gen, MonsterPopulator.java, populate, 1, Low
-gen, MonsterPopulator.java, populate, 11, Medium
-gen, MonsterPopulator.java, place, 1, Low
-gen, MonsterPopulator.java, pickFree, 5, Low
-gen, MonsterPopulator.java, candidateSpots, 10, Low
-gen, ProceduralFloorSource.java, ProceduralFloorSource, 1, Low
-gen, ProceduralFloorSource.java, ProceduralFloorSource, 1, Low
-gen, ProceduralFloorSource.java, createFloor, 5, Low
-gen, ProceduralFloorSource.java, populate, 5, Low
-gen, ProceduralFloorSource.java, scaleMonsters, 3, Low
-gen, ProceduralFloorSource.java, deepestDepth, 1, Low
-gen, ProceduralFloorSource.java, runSeed, 1, Low
-gen, ResidentPlacer.java, ResidentPlacer, 1, Low
-gen, ResidentPlacer.java, placeAtriumResidents, 1, Low
-gen, ResidentPlacer.java, bossFor, 4, Low
-gen, ResidentPlacer.java, placeZoneBoss, 4, Low
-gen, ResidentPlacer.java, placeWarden, 3, Low
-gen, ResidentPlacer.java, placeRegistrar, 2, Low
-gen, ResidentPlacer.java, freeSpotNear, 7, Low
-gen, RoomDecorator.java, decorate, 5, Low
-gen, RoomDecorator.java, farthestRoom, 5, Low
-gen, RoomDecorator.java, assignSpecialRooms, 8, Low
-gen, RoomDecorator.java, assignTypes, 7, Low
-gen, RoomDecorator.java, fitsRoom, 9, Low
-gen, RoomDecorator.java, approachTiles, 5, Low
-gen, RoomDecorator.java, paint, 7, Low
-gen, RoomDecorator.java, paintPillars, 7, Low
-gen, RoomDecorator.java, paintPool, 3, Low
-gen, RoomDecorator.java, scatter, 3, Low
-gen, RoomDecorator.java, paintRift, 7, Low
-gen, RoomDecorator.java, paintShrine, 3, Low
-gen, RoomDecorator.java, placeStairs, 10, Low
-gen, RoomDecorator.java, nextToSolid, 4, Low
-gen, RoomPlacer.java, place, 8, Low
-gen, RoomPlacer.java, fits, 3, Low
-gen, TrapPlacer.java, trapCount, 1, Low
-gen, TrapPlacer.java, place, 4, Low
-gen, TrapPlacer.java, candidateSpots, 9, Low
-gen, TutorialFloorSource.java, createFloor, 2, Low
-gen, TutorialFloorSource.java, deepestDepth, 1, Low
-gen, TutorialFloorSource.java, populate, 2, Low
-gen, TutorialFloorSource.java, welcomeMessage, 1, Low
-gen, TutorialFloorSource.java, isTutorial, 1, Low
-item, Armor.java, displayName, 1, Low
-item, Armor.java, armor, 1, Low
-item, Armor.java, evasionPenalty, 1, Low
-item, Armor.java, minDepth, 1, Low
-item, Armor.java, spawnWeight, 1, Low
-item, Armor.java, Armor, 1, Low
-item, Armor.java, kind, 1, Low
-item, Armor.java, kindName, 1, Low
-item, Armor.java, category, 1, Low
-item, Armor.java, armorValue, 1, Low
-item, Armor.java, evasionPenalty, 1, Low
-item, Armor.java, value, 1, Low
-item, Armor.java, copyWithQuantity, 1, Low
-item, EquippableItem.java, EquippableItem, 1, Low
-item, EquippableItem.java, upgrade, 1, Low
-item, EquippableItem.java, addUpgrade, 1, Low
-item, EquippableItem.java, isCursed, 1, Low
-item, EquippableItem.java, removeCurse, 2, Low
-item, EquippableItem.java, isKnown, 1, Low
-item, EquippableItem.java, reveal, 1, Low
-item, EquippableItem.java, name, 3, Low
-item, EquippableItem.java, describe, 2, Low
-item, Food.java, satiety, 1, Low
-item, Food.java, healing, 1, Low
-item, Food.java, spawnWeight, 1, Low
-item, Food.java, Food, 1, Low
-item, Food.java, kind, 1, Low
-item, Food.java, category, 1, Low
-item, Food.java, name, 1, Low
-item, Food.java, pluralName, 1, Low
-item, Food.java, value, 1, Low
-item, Food.java, isStackable, 1, Low
-item, Food.java, canStackWith, 2, Low
-item, Food.java, copyWithQuantity, 1, Low
-item, Gold.java, Gold, 1, Low
-item, Gold.java, category, 1, Low
-item, Gold.java, name, 1, Low
-item, Gold.java, value, 1, Low
-item, Gold.java, isStackable, 1, Low
-item, Gold.java, canStackWith, 1, Low
-item, Gold.java, copyWithQuantity, 1, Low
-item, Identification.java, Identification, 3, Low
-item, Identification.java, colorOf, 1, Low
-item, Identification.java, labelOf, 1, Low
-item, Identification.java, isKnown, 1, Low
-item, Identification.java, isKnown, 1, Low
-item, Identification.java, learn, 1, Low
-item, Identification.java, learn, 1, Low
-item, Identification.java, isIdentified, 4, Low
-item, Identification.java, identify, 4, Low
-item, Inventory.java, Inventory, 1, Low
-item, Inventory.java, Inventory, 3, Low
-item, Inventory.java, canAdd, 2, Low
-item, Inventory.java, add, 4, Low
-item, Inventory.java, findStackFor, 4, Low
-item, Inventory.java, remove, 5, Low
-item, Inventory.java, removeOne, 1, Low
-item, Inventory.java, get, 3, Low
-item, Inventory.java, indexOf, 1, Low
-item, Inventory.java, contains, 1, Low
-item, Inventory.java, ofType, 3, Low
-item, Inventory.java, items, 1, Low
-item, Inventory.java, size, 1, Low
-item, Inventory.java, capacity, 1, Low
-item, Inventory.java, isFull, 1, Low
-item, Inventory.java, letterFor, 1, Low
-item, Inventory.java, indexFor, 3, Low
-item, Item.java, Item, 2, Low
-item, Item.java, pluralName, 1, Low
-item, Item.java, isStackable, 1, Low
-item, Item.java, canStackWith, 1, Low
-item, Item.java, describe, 2, Low
-item, Item.java, article, 3, Low
-item, Item.java, quantity, 1, Low
-item, Item.java, setQuantity, 2, Low
-item, Item.java, split, 3, Low
-item, Item.java, toString, 1, Low
-item, ItemCategory.java, glyph, 1, Low
-item, ItemCategory.java, color, 1, Low
-item, ItemGenerator.java, categoryTable, 2, Low
-item, ItemGenerator.java, randomItem, 8, Low
-item, ItemGenerator.java, randomPotion, 2, Low
-item, ItemGenerator.java, randomScroll, 2, Low
-item, ItemGenerator.java, randomFood, 2, Low
-item, ItemGenerator.java, randomWeapon, 3, Low
-item, ItemGenerator.java, randomArmor, 4, Low
-item, ItemGenerator.java, randomThrown, 3, Low
-item, ItemGenerator.java, randomWand, 2, Low
-item, ItemGenerator.java, rollUpgrade, 5, Low
-item, ItemGenerator.java, gold, 1, Low
-item, ItemGenerator.java, monsterDrop, 3, Low
-item, ItemGenerator.java, startingKit, 1, Low
-item, KeyItem.java, KeyItem, 1, Low
-item, KeyItem.java, depth, 1, Low
-item, KeyItem.java, isMaster, 1, Low
-item, KeyItem.java, opens, 2, Low
-item, KeyItem.java, category, 1, Low
-item, KeyItem.java, name, 2, Low
-item, KeyItem.java, pluralName, 2, Low
-item, KeyItem.java, value, 1, Low
-item, KeyItem.java, copyWithQuantity, 1, Low
-item, Potion.java, displayName, 1, Low
-item, Potion.java, isBeneficial, 1, Low
-item, Potion.java, spawnWeight, 1, Low
-item, Potion.java, Potion, 1, Low
-item, Potion.java, kind, 1, Low
-item, Potion.java, category, 1, Low
-item, Potion.java, name, 2, Low
-item, Potion.java, pluralName, 2, Low
-item, Potion.java, value, 1, Low
-item, Potion.java, isStackable, 1, Low
-item, Potion.java, canStackWith, 2, Low
-item, Potion.java, copyWithQuantity, 1, Low
-item, QuestItem.java, QuestItem, 1, Low
-item, QuestItem.java, kind, 1, Low
-item, QuestItem.java, category, 1, Low
-item, QuestItem.java, name, 1, Low
-item, QuestItem.java, pluralName, 1, Low
-item, QuestItem.java, describe, 2, Low
-item, QuestItem.java, value, 1, Low
-item, QuestItem.java, isStackable, 1, Low
-item, QuestItem.java, canStackWith, 3, Low
-item, QuestItem.java, copyWithQuantity, 1, Low
-item, Scroll.java, displayName, 1, Low
-item, Scroll.java, spawnWeight, 1, Low
-item, Scroll.java, Scroll, 1, Low
-item, Scroll.java, kind, 1, Low
-item, Scroll.java, category, 1, Low
-item, Scroll.java, name, 2, Low
-item, Scroll.java, pluralName, 2, Low
-item, Scroll.java, value, 1, Low
-item, Scroll.java, isStackable, 1, Low
-item, Scroll.java, canStackWith, 2, Low
-item, Scroll.java, copyWithQuantity, 1, Low
-item, ThrownWeapon.java, minDepth, 1, Low
-item, ThrownWeapon.java, spawnWeight, 1, Low
-item, ThrownWeapon.java, ThrownWeapon, 1, Low
-item, ThrownWeapon.java, kind, 1, Low
-item, ThrownWeapon.java, profile, 1, Low
-item, ThrownWeapon.java, category, 1, Low
-item, ThrownWeapon.java, name, 1, Low
-item, ThrownWeapon.java, pluralName, 1, Low
-item, ThrownWeapon.java, value, 1, Low
-item, ThrownWeapon.java, isStackable, 1, Low
-item, ThrownWeapon.java, canStackWith, 2, Low
-item, ThrownWeapon.java, copyWithQuantity, 1, Low
-item, Wand.java, displayName, 1, Low
-item, Wand.java, minCharges, 1, Low
-item, Wand.java, maxCharges, 1, Low
-item, Wand.java, spawnWeight, 1, Low
-item, Wand.java, Wand, 2, Low
-item, Wand.java, kind, 1, Low
-item, Wand.java, charges, 1, Low
-item, Wand.java, capacity, 1, Low
-item, Wand.java, useCharge, 2, Low
-item, Wand.java, tickRecharge, 3, Low
-item, Wand.java, category, 1, Low
-item, Wand.java, name, 1, Low
-item, Wand.java, value, 1, Low
-item, Wand.java, copyWithQuantity, 1, Low
-item, Weapon.java, displayName, 1, Low
-item, Weapon.java, minDamage, 1, Low
-item, Weapon.java, maxDamage, 1, Low
-item, Weapon.java, accuracyBonus, 1, Low
-item, Weapon.java, attackCost, 1, Low
-item, Weapon.java, minDepth, 1, Low
-item, Weapon.java, spawnWeight, 1, Low
-item, Weapon.java, Weapon, 1, Low
-item, Weapon.java, kind, 1, Low
-item, Weapon.java, kindName, 1, Low
-item, Weapon.java, category, 1, Low
-item, Weapon.java, accuracyBonus, 1, Low
-item, Weapon.java, attackCost, 1, Low
-item, Weapon.java, profile, 1, Low
-item, Weapon.java, value, 1, Low
-item, Weapon.java, copyWithQuantity, 1, Low
-persist, HighScoreTable.java, toLine, 1, Low
-persist, HighScoreTable.java, fromLine, 2, Low
-persist, HighScoreTable.java, clean, 2, Low
-persist, HighScoreTable.java, add, 3, Low
-persist, HighScoreTable.java, qualifies, 2, Low
-persist, HighScoreTable.java, entries, 1, Low
-persist, HighScoreTable.java, toText, 2, Low
-persist, HighScoreTable.java, parse, 4, Low
-persist, LifetimeStats.java, record, 5, Low
-persist, LifetimeStats.java, winPercent, 2, Low
-persist, LifetimeStats.java, averageTurns, 2, Low
-persist, LifetimeStats.java, mostCommonCause, 3, Low
-persist, LifetimeStats.java, toText, 3, Low
-persist, LifetimeStats.java, line, 1, Low
-persist, LifetimeStats.java, parse, 4, Low
-persist, LifetimeStats.java, apply, 15, Medium
-persist, LifetimeStats.java, runs, 1, Low
-persist, LifetimeStats.java, wins, 1, Low
-persist, LifetimeStats.java, deaths, 1, Low
-persist, LifetimeStats.java, totalTurns, 1, Low
-persist, LifetimeStats.java, totalKills, 1, Low
-persist, LifetimeStats.java, bossesDefeated, 1, Low
-persist, LifetimeStats.java, goldCollected, 1, Low
-persist, LifetimeStats.java, deepestDepth, 1, Low
-persist, LifetimeStats.java, bestScore, 1, Low
-persist, LifetimeStats.java, potionsDrunk, 1, Low
-persist, LifetimeStats.java, scrollsRead, 1, Low
-persist, ReplayRunner.java, ReplayRunner, 1, Low
-persist, ReplayRunner.java, replay, 1, Low
-persist, ReplayRunner.java, replay, 2, Low
-persist, RunRecord.java, RunRecord, 8, Low
-persist, SaveStore.java, SaveStore, 1, Low
-persist, SaveStore.java, standard, 3, Low
-persist, SaveStore.java, directory, 1, Low
-persist, SaveStore.java, hasSavedRun, 1, Low
-persist, SaveStore.java, saveRun, 1, Low
-persist, SaveStore.java, loadRun, 1, Low
-persist, SaveStore.java, deleteRun, 2, Low
-persist, SaveStore.java, saveLastRun, 1, Low
-persist, SaveStore.java, loadScores, 1, Low
-persist, SaveStore.java, saveScores, 1, Low
-persist, SaveStore.java, loadLifetimeStats, 1, Low
-persist, SaveStore.java, saveLifetimeStats, 1, Low
-persist, SaveStore.java, loadLastRun, 1, Low
-persist, SaveStore.java, loadAchievements, 4, Low
-persist, SaveStore.java, recordAchievements, 5, Low
-persist, SaveStore.java, write, 2, Low
-persist, SaveStore.java, read, 3, Low
-progression, Achievement.java, title, 1, Low
-progression, Achievement.java, description, 1, Low
-progression, AchievementTracker.java, unlock, 2, Low
-progression, AchievementTracker.java, check, 17, Medium
-progression, AchievementTracker.java, onBossDefeated, 2, Low
-progression, AchievementTracker.java, checkQuest, 2, Low
-progression, AchievementTracker.java, undercroftKills, 6, Low
-progression, AchievementTracker.java, earned, 1, Low
-progression, Experience.java, Experience, 1, Low
-progression, Experience.java, thresholdFor, 3, Low
-progression, Experience.java, levelFor, 3, Low
-progression, Experience.java, grantsPerk, 1, Low
-progression, Experience.java, grantsEvasion, 1, Low
-progression, Perk.java, title, 1, Low
-progression, Perk.java, description, 1, Low
-progression, ScoreCalculator.java, ScoreCalculator, 1, Low
-progression, ScoreCalculator.java, score, 3, Low
-progression, ScoreCalculator.java, completedSideQuests, 4, Low
-quest, Conversations.java, Conversations, 1, Low
-quest, Conversations.java, talk, 11, Medium
-quest, Conversations.java, archivist, 8, Low
-quest, Conversations.java, tinkerer, 1, Low
-quest, Conversations.java, loremaster, 5, Low
-quest, Conversations.java, scribe, 6, Low
-quest, Conversations.java, decipher, 8, Low
-quest, Conversations.java, locksmith, 4, Low
-quest, Conversations.java, warden, 5, Low
-quest, Conversations.java, releaseMutants, 9, Low
-quest, Conversations.java, tigerStatue, 5, Low
-quest, Conversations.java, removeQuestItems, 4, Low
-quest, Conversations.java, giveOrDrop, 2, Low
-quest, Quest.java, title, 1, Low
-quest, Quest.java, giver, 1, Low
-quest, Quest.java, description, 1, Low
-quest, Quest.java, goal, 1, Low
-quest, Quest.java, Quest, 1, Low
-quest, Quest.java, id, 1, Low
-quest, Quest.java, state, 1, Low
-quest, Quest.java, progress, 1, Low
-quest, Quest.java, start, 2, Low
-quest, Quest.java, setProgress, 4, Low
-quest, Quest.java, complete, 2, Low
-quest, Quest.java, isOpen, 2, Low
-quest, QuestLog.java, QuestLog, 2, Low
-quest, QuestLog.java, get, 1, Low
-quest, QuestLog.java, started, 3, Low
-quest, QuestLog.java, update, 1, Low
-quest, QuestLog.java, countQuestItems, 1, Low
-quest, QuestLog.java, exploredFloors, 6, Low
-quest, QuestLog.java, onMonsterKilled, 3, Low
-quest, QuestLog.java, onVaultUnlocked, 1, Low
-quest, QuestLog.java, vaultsUnlocked, 1, Low
-quest, QuestLog.java, mutantsKilled, 1, Low
-quest, QuestLog.java, mutantsReleased, 1, Low
-quest, QuestLog.java, markMutantsReleased, 1, Low
-quest, QuestLog.java, tigerBlessingUsed, 1, Low
-quest, QuestLog.java, markTigerBlessingUsed, 1, Low
-quest, Shop.java, Shop, 1, Low
-quest, Shop.java, stock, 1, Low
-quest, Shop.java, buyPrice, 1, Low
-quest, Shop.java, sellPrice, 2, Low
-quest, Shop.java, buy, 6, Low
-quest, Shop.java, sell, 5, Low
-quest, Shop.java, label, 4, Low
-ui\audio, AudioPlayer.java, AudioPlayer, 2, Low
-ui\audio, AudioPlayer.java, playMusic, 2, Low
-ui\audio, AudioPlayer.java, startCurrent, 7, Low
-ui\audio, AudioPlayer.java, stopMusic, 3, Low
-ui\audio, AudioPlayer.java, play, 6, Low
-ui\audio, AudioPlayer.java, onEvent, 1, Low
-ui\audio, AudioPlayer.java, soundFor, 21, High
-ui\audio, AudioPlayer.java, toggleMusic, 2, Low
-ui\audio, AudioPlayer.java, toggleSoundEffects, 1, Low
-ui\audio, AudioPlayer.java, isMusicOn, 1, Low
-ui\audio, AudioPlayer.java, isSoundOn, 1, Low
-ui\audio, AudioPlayer.java, isAvailable, 1, Low
-ui\audio, AudioPlayer.java, close, 3, Low
-ui\audio, AudioPlayer.java, open, 2, Low
-ui\audio, Sound.java, Segment, 1, Low
-ui\audio, Sound.java, seg, 1, Low
-ui\audio, Sound.java, render, 3, Low
-ui\audio, Synth.java, Synth, 1, Low
-ui\audio, Synth.java, frequency, 1, Low
-ui\audio, Synth.java, toPcm, 2, Low
-ui\audio, Synth.java, samples, 1, Low
-ui\audio, Tune.java, loops, 1, Low
-ui\audio, Tune.java, forSession, 9, Low
-ui\audio, Tune.java, Note, 1, Low
-ui\audio, Tune.java, parse, 5, Low
-ui\audio, Tune.java, midiOf, 2, Low
-ui\audio, Tune.java, lengthOf, 2, Low
-ui\audio, Tune.java, render, 5, Low
-ui\audio, Tune.java, voice, 3, Low
-ui, Camera.java, Camera, 1, Low
-ui, Camera.java, origin, 2, Low
-ui, GameView.java, GameView, 5, Low
-ui, GameView.java, root, 1, Low
-ui, GameView.java, keyPressed, 36, Very High
-ui, GameView.java, onShopKey, 5, Low
-ui, GameView.java, keyTyped, 6, Low
-ui, GameView.java, submit, 2, Low
-ui, GameView.java, refresh, 17, Medium
-ui, GameView.java, drawMap, 28, High
-ui, GameView.java, drawEndBanner, 7, Low
-ui, GameView.java, inventoryText, 4, Low
-ui, GameView.java, drawHelp, 2, Low
-ui, GameView.java, drawJournal, 6, Low
-ui, GameView.java, drawPerks, 2, Low
-ui, GameView.java, drawShop, 5, Low
-ui, GameView.java, drawPanel, 2, Low
-ui, GameView.java, label, 2, Low
-ui, InputMapper.java, InputMapper, 1, Low
-ui, InputMapper.java, directionFor, 2, Low
-ui, InputMapper.java, fromKey, 15, Medium
-ui, InputMapper.java, fromTyped, 3, Low
-ui, SymbolLegend.java, Entry, 1, Low
-ui, SymbolLegend.java, SymbolLegend, 1, Low
-ui, SymbolLegend.java, build, 1, Low
-ui, SymbolLegend.java, heading, 1, Low
-ui, SymbolLegend.java, npc, 1, Low
-ui, SymbolLegend.java, item, 1, Low
-ui, SymbolLegend.java, terrain, 1, Low
-ui, SymbolLegend.java, draw, 4, Low
-ui, TileRenderer.java, TileRenderer, 1, Low
-ui, TileRenderer.java, usePalette, 6, Low
-ui, TileRenderer.java, clear, 1, Low
-ui, TileRenderer.java, hash, 1, Low
-ui, TileRenderer.java, shade, 3, Low
-ui, TileRenderer.java, drawWall, 2, Low
-ui, TileRenderer.java, floor, 2, Low
-ui, TileRenderer.java, planks, 1, Low
-ui, TileRenderer.java, drawPlayer, 1, Low
-ui, TileRenderer.java, drawMonster, 5, Low
-ui, TileRenderer.java, drawNpc, 4, Low
-ui, TileRenderer.java, drawCompanion, 2, Low
-ui, TileRenderer.java, drawTigerFace, 1, Low
-ui, TileRenderer.java, shadow, 1, Low
-ui, TileRenderer.java, healthBar, 3, Low
-ui, TileRenderer.java, glyph, 1, Low
-ui, TileRenderer.java, drawFire, 1, Low
-ui, TileRenderer.java, drawTrap, 1, Low
-ui, TileRenderer.java, drawItem, 12, Medium
-ui, TileRenderer.java, fill, 1, Low
-ui, TitleScreen.java, root, 1, Low
-ui, TitleScreen.java, keyPressed, 15, Medium
-ui, TitleScreen.java, keyTyped, 10, Low
-ui, TitleScreen.java, choose, 9, Low
-ui, TitleScreen.java, draw, 13, Medium
-ui, TitleScreen.java, mainLayoutHeight, 1, Low
-ui, TitleScreen.java, storyColumn, 1, Low
-ui, TitleScreen.java, storyLines, 3, Low
-ui, TitleScreen.java, wrap, 6, Low
-ui, TitleScreen.java, drawFrame, 2, Low
-ui, TitleScreen.java, drawStats, 3, Low
-ui, TitleScreen.java, drawAchievements, 4, Low
-ui, TitleScreen.java, drawScores, 5, Low
-util, SeedDeriver.java, SeedDeriver, 1, Low
-util, SeedDeriver.java, derive, 1, Low
-util, SeedDeriver.java, rngFor, 1, Low
-util, SplitMixRng.java, SplitMixRng, 1, Low
-util, SplitMixRng.java, nextLong, 1, Low
-util, SplitMixRng.java, nextInt, 3, Low
-util, SplitMixRng.java, nextDouble, 1, Low
-util, SplitMixRng.java, state, 1, Low
-util, SplitMixRng.java, setState, 1, Low
-util, SplitMixRng.java, mix, 1, Low
-util, WeightedTable.java, add, 3, Low
-util, WeightedTable.java, pick, 4, Low
-util, WeightedTable.java, without, 3, Low
-util, WeightedTable.java, weightOf, 2, Low
-util, WeightedTable.java, totalWeight, 1, Low
-util, WeightedTable.java, isEmpty, 1, Low
-util, WeightedTable.java, items, 1, Low
-world, Direction.java, dx, 1, Low
-world, Direction.java, dy, 1, Low
-world, Direction.java, isDiagonal, 2, Low
-world, Direction.java, opposite, 1, Low
-world, Direction.java, clockwise, 1, Low
-world, Direction.java, counterClockwise, 1, Low
-world, Direction.java, fromDelta, 4, Low
-world, Direction.java, toward, 1, Low
-world, FieldOfView.java, FieldOfView, 1, Low
-world, FieldOfView.java, compute, 4, Low
-world, FieldOfView.java, canSee, 2, Low
-world, Floor.java, Floor, 4, Low
-world, Floor.java, width, 1, Low
-world, Floor.java, height, 1, Low
-world, Floor.java, depth, 1, Low
-world, Floor.java, name, 1, Low
-world, Floor.java, isInBounds, 4, Low
-world, Floor.java, isInterior, 4, Low
-world, Floor.java, terrainAt, 2, Low
-world, Floor.java, setTerrain, 1, Low
-world, Floor.java, fill, 2, Low
-world, Floor.java, fillRect, 3, Low
-world, Floor.java, isPassable, 2, Low
-world, Floor.java, blocksSight, 2, Low
-world, Floor.java, canStep, 7, Low
-world, Floor.java, isVisible, 2, Low
-world, Floor.java, isExplored, 2, Low
-world, Floor.java, updateVisibility, 4, Low
-world, Floor.java, revealAll, 2, Low
-world, Floor.java, openTileCount, 4, Low
-world, Floor.java, exploredOpenTileCount, 5, Low
-world, Floor.java, entrance, 1, Low
-world, Floor.java, setEntrance, 1, Low
-world, Floor.java, exit, 1, Low
-world, Floor.java, setExit, 2, Low
-world, Floor.java, positionsOf, 4, Low
-world, Floor.java, count, 1, Low
-world, Floor.java, rooms, 1, Low
-world, Floor.java, addRoom, 1, Low
-world, Floor.java, roomAt, 3, Low
-world, Floor.java, roomWithRole, 3, Low
-world, Floor.java, zone, 1, Low
-world, Floor.java, passablePositions, 4, Low
-world, Floor.java, checkBounds, 3, Low
-world, FloorParser.java, FloorParser, 1, Low
-world, FloorParser.java, parse, 13, Medium
-world, LineOfSight.java, LineOfSight, 1, Low
-world, LineOfSight.java, line, 8, Low
-world, LineOfSight.java, isClear, 4, Low
-world, LineOfSight.java, trajectory, 5, Low
-world, Pathfinder.java, Pathfinder, 1, Low
-world, Pathfinder.java, findPath, 1, Low
-world, Pathfinder.java, distanceMap, 8, Low
-world, Pathfinder.java, reachableFrom, 6, Low
-world, Pathfinder.java, rebuild, 2, Low
-world, Pathfinder.java, Node, 1, Low
-world, Position.java, Position, 3, Low
-world, Room.java, Room, 3, Low
-world, Room.java, id, 1, Low
-world, Room.java, left, 1, Low
-world, Room.java, top, 1, Low
-world, Room.java, right, 1, Low
-world, Room.java, bottom, 1, Low
-world, Room.java, width, 1, Low
-world, Room.java, height, 1, Low
-world, Room.java, area, 1, Low
-world, Room.java, center, 1, Low
-world, Room.java, contains, 4, Low
-world, Room.java, isOnWall, 8, Low
-world, Room.java, outwardFrom, 5, Low
-world, Room.java, intersects, 4, Low
-world, Room.java, interior, 3, Low
-world, Room.java, wallPositions, 5, Low
-world, Room.java, role, 1, Low
-world, Room.java, setRole, 1, Low
-world, Room.java, type, 1, Low
-world, Room.java, setType, 1, Low
-world, Room.java, doorways, 1, Low
-world, Room.java, addDoorway, 2, Low
-world, Room.java, openings, 1, Low
-world, Room.java, setOpenings, 1, Low
-world, Room.java, isDeadEnd, 2, Low
-world, Room.java, connections, 1, Low
-world, Room.java, connectTo, 1, Low
-world, Room.java, toString, 1, Low
-world, Terrain.java, symbol, 1, Low
-world, Terrain.java, displaySymbol, 1, Low
-world, Terrain.java, isPassable, 1, Low
-world, Terrain.java, blocksSight, 1, Low
-world, Terrain.java, isSolid, 1, Low
-world, Terrain.java, isDoor, 1, Low
-world, Terrain.java, description, 1, Low
-world, Terrain.java, appearance, 2, Low
-world, Terrain.java, isTraversable, 3, Low
-world, Terrain.java, fromSymbol, 3, Low
-world, Trap.java, displayName, 1, Low
-world, Trap.java, color, 1, Low
-world, Trap.java, Trap, 1, Low
-world, Trap.java, type, 1, Low
-world, Trap.java, isHidden, 1, Low
-world, Trap.java, reveal, 1, Low
-world, Zone.java, forDepth, 5, Low
-world, Zone.java, floorName, 3, Low
-world, Zone.java, title, 1, Low
-world, Zone.java, firstDepth, 1, Low
-world, Zone.java, lastDepth, 1, Low
-world, Zone.java, isGenerated, 1, Low
-world, Zone.java, width, 1, Low
-world, Zone.java, height, 1, Low
-world, Zone.java, minRooms, 1, Low
-world, Zone.java, maxRooms, 1, Low
-world, Zone.java, minRoomWidth, 1, Low
-world, Zone.java, maxRoomWidth, 1, Low
-world, Zone.java, minRoomHeight, 1, Low
-world, Zone.java, maxRoomHeight, 1, Low
-world, Zone.java, doorPercent, 1, Low
-world, Zone.java, loopPercent, 1, Low
-world, Zone.java, vaultPercent, 1, Low
-world, Zone.java, secretPercent, 1, Low
-world, Zone.java, roomTypes, 2, Low
-combat, CombatResolverTest.java, hitDealsRolledDamageMinusArmor, 1, Low
-effect, EffectManagerTest.java, repeatedPoisonIntensifies, 1, Low
-engine, GameSessionTest.java, setUp, 1, Low
-engine, GameSessionTest.java, movingIntoOpenFloorTakesATurn, 1, Low
-engine, GameSessionTest.java, walkingIntoAClosedDoorOpensIt, 1, Low
-engine, TurnSchedulerTest.java, act, 1, Low
-engine, TurnSchedulerTest.java, fasterActorActsMoreOften, 2, Low
-engine, UseItemCommandTest.java, setUp, 1, Low
-engine, UseItemCommandTest.java, drinkingAnUnknownPotionIdentifiesIt, 1, Low
-gen, DungeonGeneratorTest.java, sameSeedProducesSameFloor, 1, Low
-item, InventoryTest.java, matchingPotionsShareOneSlot, 1, Low
-persist, HighScoreTableTest.java, entriesAreKeptHighestFirst, 1, Low
-persist, ReplayRunnerTest.java, savedRecordReplaysToTheSameState, 2, Low
-util, ScriptedRng.java, ScriptedRng, 2, Low
-util, ScriptedRng.java, nextInt, 4, Low
-util, ScriptedRng.java, nextLong, 1, Low
-util, ScriptedRng.java, nextDouble, 1, Low
-util, ScriptedRng.java, remaining, 1, Low
-world, FieldOfViewTest.java, wallHidesTilesBehindIt, 1, Low
-world, PathfinderTest.java, findsShortestPathAroundAWall, 1, Low
-world, PositionTest.java, stepEastIncreasesColumn, 1, Low
-world, PositionTest.java, stepNorthDecreasesRow, 1, Low
+Path,File,Function,CCM,Complexity
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,start,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,newGame,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,tutorial,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,continueGame,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,quit,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,stop,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,quitToTitle,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,runFinished,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,showTitle,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,showGame,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,setScreen,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,rememberChoices,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,recordAchievements,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,saveIfInProgress,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,save,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,HallsApp.java,parseSeed,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,Launcher.java,Launcher,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,Launcher.java,main,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,ReplayTool.java,ReplayTool,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,ReplayTool.java,main,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,ReplayTool.java,run,10,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,ReplayTool.java,printSummary,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\app,ReplayTool.java,renderMap,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\combat,AttackProfile.java,basic,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\combat,AttackProfile.java,withAccuracyBonus,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\combat,AttackResult.java,miss,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\combat,Combat.java,Combat,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\combat,Combat.java,attack,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\combat,CombatResolver.java,CombatResolver,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\combat,CombatResolver.java,hitChance,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\combat,CombatResolver.java,resolve,14,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\combat,DamageType.java,reducedByArmor,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,apply,11,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,tick,10,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,modifyActionCost,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,accuracyModifier,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,damagePercent,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,absorb,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,has,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,magnitude,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,remaining,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,remove,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,cureHarmful,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,clear,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,active,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectManager.java,isEmpty,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectType.java,adjective,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectType.java,endPhrase,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectType.java,stacking,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectType.java,isHarmful,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,EffectType.java,displayName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,StatusEffect.java,StatusEffect,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,StatusEffect.java,type,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,StatusEffect.java,remaining,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,StatusEffect.java,magnitude,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,StatusEffect.java,setRemaining,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,StatusEffect.java,setMagnitude,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,StatusEffect.java,countDown,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\effect,StatusEffect.java,toString,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Actor.java,isActive,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Actor.java,nextTurn,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Actor.java,setNextTurn,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Actor.java,sequence,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Actor.java,setSequence,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,AsciiRenderer.java,AsciiRenderer,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,AsciiRenderer.java,render,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,CloseDoorCommand.java,CloseDoorCommand,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,CloseDoorCommand.java,nearest,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,CloseDoorCommand.java,encode,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,CloseDoorCommand.java,execute,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,CommandCodec.java,CommandCodec,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,CommandCodec.java,decode,15,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,CommandCodec.java,apply,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,CommandResult.java,CommandResult,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Difficulty.java,title,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Difficulty.java,description,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Difficulty.java,bonusHp,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Difficulty.java,extraMonsterGroups,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Difficulty.java,monsterHpPercent,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Difficulty.java,extraHealingPotions,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Difficulty.java,scorePercent,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Difficulty.java,easier,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Difficulty.java,harder,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,DropCommand.java,encode,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,DropCommand.java,execute,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,EventBus.java,subscribe,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,EventBus.java,unsubscribe,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,EventBus.java,publish,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,EventBus.java,listenerCount,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Examiner.java,Examiner,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Examiner.java,describe,17,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Examiner.java,describeMonster,13,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Examiner.java,describeNpc,11,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Examiner.java,effectsOf,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Examiner.java,withArticle,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Examiner.java,capitalize,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,initializeShrine,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,shrineChargesAt,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,consumeShrineCharges,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,monsters,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,addMonster,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,removeMonster,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,monsterAt,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,addItem,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,itemsAt,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,removeItem,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,addTrap,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,trapAt,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,addNpc,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,npcs,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,npcAt,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,addFire,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,fireAt,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,removeFire,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,FloorContents.java,itemStackCount,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameEvent.java,GameEvent,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameRules.java,GameRules,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,GameSession,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,GameSession,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,submit,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,endPlayerTurn,9,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,monsters,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,contents,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,contentsOf,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,monsterAt,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,isOccupied,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,addMonster,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,killMonster,16,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,playerKilled,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,moveCreature,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,collectGoldAndLook,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,itemsAt,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,placeItem,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,shrineChargesAt,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,applyShrineEffect,13,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,describe,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,identification,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,itemGenerator,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,companion,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,isCompanionResting,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,recruitCompanion,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,companionKnockedOut,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,placeCompanionNear,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,achievements,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,difficulty,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,stats,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,recording,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,isTutorial,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,quests,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,visitedFloor,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,npcAt,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,livingBoss,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,shop,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,openShop,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,closeShop,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,isShopOpen,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,buy,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,sell,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,choosePerk,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,giveStartingKit,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,reportEffects,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,messageIfVisible,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,scheduleMonstersOnCurrentFloor,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,changeFloor,9,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,endGame,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,refreshVisibility,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,message,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,signal,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,publish,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,rng,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,setRng,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,obtainFloor,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,render,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,seed,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,player,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,floor,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,currentFloor,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,depth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,deepestReached,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,deepestDepth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,visitedDepths,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,phase,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,turn,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,scheduler,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,events,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,messages,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,sightRadius,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,GameSession.java,setSightRadius,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Hazards.java,Hazards,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Hazards.java,ignite,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Hazards.java,tick,11,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Hazards.java,enter,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Hazards.java,igniteUnderBurningCreatures,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Hazards.java,creatureAt,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,MessageLog.java,Entry,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,MessageLog.java,MessageLog,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,MessageLog.java,add,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,MessageLog.java,recent,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,MessageLog.java,all,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,MessageLog.java,lastText,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,MessageLog.java,size,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,MoveCommand.java,encode,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,MoveCommand.java,execute,20,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,MoveCommand.java,unlock,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,MoveCommand.java,openVault,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,MoveCommand.java,openDoor,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,MoveCommand.java,arrivalMessage,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,PickUpCommand.java,encode,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,PickUpCommand.java,execute,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,recordKill,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,totalKills,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,addDamageDealt,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,addDamageTaken,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,recordPotion,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,recordScroll,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,addGoldCollected,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,recordTrap,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,recordBoss,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,setCauseOfDeath,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,damageDealt,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,damageTaken,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,potionsDrunk,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,scrollsRead,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,goldCollected,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,trapsTriggered,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,bossesDefeated,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,RunStats.java,causeOfDeath,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,SearchCommand.java,encode,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,SearchCommand.java,execute,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,StairsCommand.java,StairsCommand,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,StairsCommand.java,descend,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,StairsCommand.java,ascend,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,StairsCommand.java,isDown,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,StairsCommand.java,encode,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,StairsCommand.java,execute,10,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,ThrowCommand.java,encode,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,ThrowCommand.java,execute,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,ThrowCommand.java,nearestTarget,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Traps.java,Traps,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Traps.java,trigger,17,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Traps.java,teleportPlayer,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Traps.java,search,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Traps.java,passiveSearch,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,Traps.java,searchAround,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,TurnScheduler.java,now,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,TurnScheduler.java,add,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,TurnScheduler.java,remove,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,TurnScheduler.java,contains,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,TurnScheduler.java,actors,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,TurnScheduler.java,clearExcept,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,TurnScheduler.java,spend,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,TurnScheduler.java,delay,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,TurnScheduler.java,peekNext,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,TurnScheduler.java,runUntil,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,TurnScheduler.java,reschedule,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,encode,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,execute,12,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,toggleWeapon,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,toggleArmor,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,equipMessage,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,drink,14,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,read,10,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,introspect,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,refactor,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,debug,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,contextSwitch,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,codeReview,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,eat,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,UseItemCommand.java,name,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,WaitCommand.java,encode,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,WaitCommand.java,execute,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,WandZapper.java,WandZapper,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,WandZapper.java,zap,11,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,WandZapper.java,applyBolt,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\engine,WandZapper.java,nearestTarget,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,BossAi.java,BossAi,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,BossAi.java,thresholds,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,BossAi.java,checkPhases,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,BossAi.java,enterPhase,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,BossAi.java,registrarPhase,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,BossAi.java,summon,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,BossAi.java,teleportAway,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Companion.java,Companion,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Companion.java,syncLevel,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Companion.java,level,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Companion.java,accuracy,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Companion.java,meleeAttack,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Companion.java,subject,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Companion.java,object,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Companion.java,kills,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Companion.java,recordKill,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Companion.java,regenerate,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Companion.java,act,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,CompanionAi.java,CompanionAi,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,CompanionAi.java,takeTurn,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,CompanionAi.java,adjacentEnemy,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,CompanionAi.java,nearestAwakeEnemy,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,CompanionAi.java,step,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,Creature,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,name,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,position,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,setPosition,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,hp,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,maxHp,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,setMaxHp,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,isAlive,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,isActive,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,takeDamage,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,heal,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,setBaseAccuracy,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,setBaseEvasion,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,setBaseArmor,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,setBaseActionCost,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,accuracy,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,evasion,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,armor,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,actionCost,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,baseActionCost,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,rangedAttack,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,isImmuneTo,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,isAsleep,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,isHelpless,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,effects,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,isPlayer,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,subject,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,object,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,verb,9,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Creature.java,toString,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,Monster,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,type,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,state,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,setState,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,alert,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,isAsleep,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,meleeAttack,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,rangedAttack,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,isImmuneTo,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,lastKnownPlayerPosition,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,setLastKnownPlayerPosition,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,wanderTarget,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,setWanderTarget,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,frighten,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,fearTurns,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,countDownFear,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,generation,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,setGeneration,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,incrementGeneration,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,stolenGold,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,setStolenGold,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,bossPhase,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,advanceBossPhase,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,isBoss,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,turnsFleeing,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,countFleeingTurn,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Monster.java,act,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAbilities.java,MonsterAbilities,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAbilities.java,afterHit,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAbilities.java,afterHittingPlayer,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAbilities.java,split,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,MonsterAi,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,takeTurn,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,regenerateIfNeeded,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,canSee,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,wakes,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,shouldFlee,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,hunt,15,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,wander,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,pickWanderTarget,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,flee,10,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,randomlyStumbles,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,stepRandomly,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,stepToward,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterAi.java,canStrike,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,traits,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,has,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,appearsAt,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,meleeProfile,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,rangedProfile,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,displayName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,glyph,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,color,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,maxHp,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,accuracy,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,evasion,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,armor,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,actionCost,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,experience,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,minDepth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,maxDepth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,spawnWeight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,range,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,MonsterType.java,description,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Npc.java,displayName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Npc.java,glyph,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Npc.java,color,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Npc.java,isPerson,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Npc.java,Npc,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Npc.java,Npc,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Npc.java,text,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Npc.java,role,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Npc.java,subject,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Npc.java,object,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Npc.java,meleeAttack,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Npc.java,takeDamage,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Npc.java,act,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,Player,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,isPlayer,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,accuracy,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,evasion,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,armor,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,meleeAttack,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,thrownDamageBonus,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,attackCost,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,inventory,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,weapon,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,wornArmor,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,setWeapon,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,setWornArmor,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,isEquipped,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,gold,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,addGold,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,spendGold,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,satiety,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,hunger,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,eat,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,tickHunger,10,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,naturalRegeneration,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,experience,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,addExperience,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,gainExperience,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,offerPerks,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,choosePerk,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,perkChoices,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,hasPerk,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,perks,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,level,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,kills,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,recordKill,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\entity,Player.java,act,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,CorridorCarver.java,connect,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,CorridorCarver.java,spanningTree,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,CorridorCarver.java,addLoops,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,CorridorCarver.java,hasEdge,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,CorridorCarver.java,carve,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,CorridorCarver.java,carveLine,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,CorridorCarver.java,placeDoors,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,CorridorCarver.java,isProperDoorway,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,DungeonGenerator.java,generate,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,DungeonGenerator.java,attempt,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,DungeonGenerator.java,fallback,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,DungeonGenerator.java,lastAttempts,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,DungeonGenerator.java,lastUsedFallback,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,FixedFloorSource.java,add,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,FixedFloorSource.java,createFloor,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,FixedFloorSource.java,deepestDepth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,FixedLayouts.java,FixedLayouts,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,FloorValidator.java,validate,16,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,FloorValidator.java,checkBorder,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,FloorValidator.java,checkEdge,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,GameFactory.java,GameFactory,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,GameFactory.java,newGame,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,GameFactory.java,newGame,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,GameFactory.java,newTutorial,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,GameFactory.java,newGame,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,LootPlacer.java,itemCount,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,LootPlacer.java,place,15,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,LootPlacer.java,freeSpot,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,MonsterPopulator.java,groupCount,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,MonsterPopulator.java,tableFor,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,MonsterPopulator.java,populate,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,MonsterPopulator.java,populate,11,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,MonsterPopulator.java,place,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,MonsterPopulator.java,pickFree,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,MonsterPopulator.java,candidateSpots,10,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ProceduralFloorSource.java,ProceduralFloorSource,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ProceduralFloorSource.java,ProceduralFloorSource,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ProceduralFloorSource.java,createFloor,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ProceduralFloorSource.java,populate,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ProceduralFloorSource.java,scaleMonsters,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ProceduralFloorSource.java,deepestDepth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ProceduralFloorSource.java,runSeed,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ResidentPlacer.java,ResidentPlacer,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ResidentPlacer.java,placeAtriumResidents,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ResidentPlacer.java,bossFor,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ResidentPlacer.java,placeZoneBoss,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ResidentPlacer.java,placeWarden,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ResidentPlacer.java,placeRegistrar,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,ResidentPlacer.java,freeSpotNear,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,decorate,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,farthestRoom,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,assignSpecialRooms,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,assignTypes,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,fitsRoom,9,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,approachTiles,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,paint,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,paintPillars,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,paintPool,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,scatter,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,paintRift,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,paintShrine,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,placeStairs,10,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomDecorator.java,nextToSolid,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomPlacer.java,place,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,RoomPlacer.java,fits,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,TrapPlacer.java,trapCount,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,TrapPlacer.java,place,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,TrapPlacer.java,candidateSpots,9,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,TutorialFloorSource.java,createFloor,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,TutorialFloorSource.java,deepestDepth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,TutorialFloorSource.java,populate,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,TutorialFloorSource.java,welcomeMessage,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\gen,TutorialFloorSource.java,isTutorial,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Armor.java,displayName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Armor.java,armor,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Armor.java,evasionPenalty,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Armor.java,minDepth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Armor.java,spawnWeight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Armor.java,Armor,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Armor.java,kind,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Armor.java,kindName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Armor.java,category,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Armor.java,armorValue,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Armor.java,evasionPenalty,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Armor.java,value,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Armor.java,copyWithQuantity,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,EquippableItem.java,EquippableItem,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,EquippableItem.java,upgrade,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,EquippableItem.java,addUpgrade,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,EquippableItem.java,isCursed,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,EquippableItem.java,removeCurse,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,EquippableItem.java,isKnown,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,EquippableItem.java,reveal,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,EquippableItem.java,name,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,EquippableItem.java,describe,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Food.java,satiety,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Food.java,healing,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Food.java,spawnWeight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Food.java,Food,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Food.java,kind,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Food.java,category,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Food.java,name,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Food.java,pluralName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Food.java,value,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Food.java,isStackable,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Food.java,canStackWith,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Food.java,copyWithQuantity,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Gold.java,Gold,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Gold.java,category,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Gold.java,name,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Gold.java,value,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Gold.java,isStackable,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Gold.java,canStackWith,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Gold.java,copyWithQuantity,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Identification.java,Identification,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Identification.java,colorOf,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Identification.java,labelOf,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Identification.java,isKnown,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Identification.java,isKnown,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Identification.java,learn,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Identification.java,learn,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Identification.java,isIdentified,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Identification.java,identify,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,Inventory,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,Inventory,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,canAdd,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,add,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,findStackFor,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,remove,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,removeOne,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,get,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,indexOf,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,contains,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,ofType,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,items,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,size,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,capacity,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,isFull,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,letterFor,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Inventory.java,indexFor,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Item.java,Item,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Item.java,pluralName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Item.java,isStackable,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Item.java,canStackWith,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Item.java,describe,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Item.java,article,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Item.java,quantity,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Item.java,setQuantity,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Item.java,split,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Item.java,toString,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemCategory.java,glyph,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemCategory.java,color,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemGenerator.java,categoryTable,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemGenerator.java,randomItem,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemGenerator.java,randomPotion,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemGenerator.java,randomScroll,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemGenerator.java,randomFood,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemGenerator.java,randomWeapon,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemGenerator.java,randomArmor,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemGenerator.java,randomThrown,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemGenerator.java,randomWand,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemGenerator.java,rollUpgrade,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemGenerator.java,gold,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemGenerator.java,monsterDrop,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ItemGenerator.java,startingKit,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,KeyItem.java,KeyItem,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,KeyItem.java,depth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,KeyItem.java,isMaster,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,KeyItem.java,opens,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,KeyItem.java,category,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,KeyItem.java,name,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,KeyItem.java,pluralName,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,KeyItem.java,value,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,KeyItem.java,copyWithQuantity,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Potion.java,displayName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Potion.java,isBeneficial,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Potion.java,spawnWeight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Potion.java,Potion,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Potion.java,kind,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Potion.java,category,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Potion.java,name,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Potion.java,pluralName,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Potion.java,value,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Potion.java,isStackable,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Potion.java,canStackWith,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Potion.java,copyWithQuantity,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,QuestItem.java,QuestItem,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,QuestItem.java,kind,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,QuestItem.java,category,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,QuestItem.java,name,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,QuestItem.java,pluralName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,QuestItem.java,describe,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,QuestItem.java,value,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,QuestItem.java,isStackable,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,QuestItem.java,canStackWith,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,QuestItem.java,copyWithQuantity,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Scroll.java,displayName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Scroll.java,spawnWeight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Scroll.java,Scroll,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Scroll.java,kind,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Scroll.java,category,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Scroll.java,name,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Scroll.java,pluralName,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Scroll.java,value,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Scroll.java,isStackable,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Scroll.java,canStackWith,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Scroll.java,copyWithQuantity,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ThrownWeapon.java,minDepth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ThrownWeapon.java,spawnWeight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ThrownWeapon.java,ThrownWeapon,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ThrownWeapon.java,kind,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ThrownWeapon.java,profile,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ThrownWeapon.java,category,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ThrownWeapon.java,name,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ThrownWeapon.java,pluralName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ThrownWeapon.java,value,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ThrownWeapon.java,isStackable,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ThrownWeapon.java,canStackWith,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,ThrownWeapon.java,copyWithQuantity,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,displayName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,minCharges,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,maxCharges,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,spawnWeight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,Wand,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,kind,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,charges,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,capacity,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,useCharge,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,tickRecharge,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,category,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,name,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,value,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Wand.java,copyWithQuantity,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,displayName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,minDamage,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,maxDamage,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,accuracyBonus,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,attackCost,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,minDepth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,spawnWeight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,Weapon,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,kind,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,kindName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,category,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,accuracyBonus,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,attackCost,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,profile,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,value,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\item,Weapon.java,copyWithQuantity,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,HighScoreTable.java,toLine,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,HighScoreTable.java,fromLine,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,HighScoreTable.java,clean,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,HighScoreTable.java,add,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,HighScoreTable.java,qualifies,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,HighScoreTable.java,entries,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,HighScoreTable.java,toText,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,HighScoreTable.java,parse,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,record,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,winPercent,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,averageTurns,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,mostCommonCause,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,toText,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,line,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,parse,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,apply,15,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,runs,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,wins,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,deaths,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,totalTurns,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,totalKills,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,bossesDefeated,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,goldCollected,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,deepestDepth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,bestScore,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,potionsDrunk,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,LifetimeStats.java,scrollsRead,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,ReplayRunner.java,ReplayRunner,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,ReplayRunner.java,replay,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,ReplayRunner.java,replay,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,RunRecord.java,RunRecord,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,SaveStore,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,standard,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,directory,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,hasSavedRun,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,saveRun,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,loadRun,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,deleteRun,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,saveLastRun,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,loadScores,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,saveScores,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,loadLifetimeStats,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,saveLifetimeStats,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,loadLastRun,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,loadAchievements,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,recordAchievements,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,write,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\persist,SaveStore.java,read,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,Achievement.java,title,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,Achievement.java,description,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,AchievementTracker.java,unlock,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,AchievementTracker.java,check,17,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,AchievementTracker.java,onBossDefeated,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,AchievementTracker.java,checkQuest,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,AchievementTracker.java,undercroftKills,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,AchievementTracker.java,earned,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,Experience.java,Experience,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,Experience.java,thresholdFor,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,Experience.java,levelFor,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,Experience.java,grantsPerk,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,Experience.java,grantsEvasion,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,Perk.java,title,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,Perk.java,description,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,ScoreCalculator.java,ScoreCalculator,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,ScoreCalculator.java,score,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\progression,ScoreCalculator.java,completedSideQuests,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Conversations.java,Conversations,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Conversations.java,talk,11,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Conversations.java,archivist,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Conversations.java,tinkerer,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Conversations.java,loremaster,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Conversations.java,scribe,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Conversations.java,decipher,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Conversations.java,locksmith,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Conversations.java,warden,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Conversations.java,releaseMutants,9,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Conversations.java,tigerStatue,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Conversations.java,removeQuestItems,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Conversations.java,giveOrDrop,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Quest.java,title,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Quest.java,giver,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Quest.java,description,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Quest.java,goal,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Quest.java,Quest,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Quest.java,id,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Quest.java,state,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Quest.java,progress,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Quest.java,start,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Quest.java,setProgress,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Quest.java,complete,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Quest.java,isOpen,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,QuestLog,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,get,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,started,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,update,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,countQuestItems,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,exploredFloors,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,onMonsterKilled,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,onVaultUnlocked,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,vaultsUnlocked,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,mutantsKilled,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,mutantsReleased,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,markMutantsReleased,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,tigerBlessingUsed,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,QuestLog.java,markTigerBlessingUsed,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Shop.java,Shop,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Shop.java,stock,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Shop.java,buyPrice,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Shop.java,sellPrice,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Shop.java,buy,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Shop.java,sell,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\quest,Shop.java,label,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,AudioPlayer,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,playMusic,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,startCurrent,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,stopMusic,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,play,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,onEvent,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,soundFor,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,toggleMusic,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,toggleSoundEffects,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,isMusicOn,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,isSoundOn,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,isAvailable,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,close,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,AudioPlayer.java,open,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Sound.java,Segment,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Sound.java,seg,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Sound.java,render,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Synth.java,Synth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Synth.java,frequency,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Synth.java,toPcm,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Synth.java,samples,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Tune.java,loops,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Tune.java,forSession,9,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Tune.java,Note,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Tune.java,parse,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Tune.java,midiOf,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Tune.java,lengthOf,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Tune.java,render,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui\audio,Tune.java,voice,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,Camera.java,Camera,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,Camera.java,origin,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,GameView,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,root,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,keyPressed,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,handleFinishedKey,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,handlePerkKey,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,handleLookKey,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,handlePendingItemKey,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,handleEscape,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,handlePlayingKey,11,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,onShopKey,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,keyTyped,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,submit,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,refresh,17,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawMap,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawItems,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawTraps,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawFires,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawCompanion,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawNpcs,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawMonsters,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawLookCursor,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawOverlays,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawEndBanner,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,inventoryText,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawHelp,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawJournal,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawPerks,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawShop,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,drawPanel,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,GameView.java,label,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,InputMapper.java,InputMapper,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,InputMapper.java,directionFor,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,InputMapper.java,fromKey,15,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,InputMapper.java,fromTyped,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,SymbolLegend.java,Entry,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,SymbolLegend.java,SymbolLegend,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,SymbolLegend.java,build,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,SymbolLegend.java,heading,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,SymbolLegend.java,npc,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,SymbolLegend.java,item,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,SymbolLegend.java,terrain,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,SymbolLegend.java,draw,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,TileRenderer,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,usePalette,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,clear,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,hash,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,shade,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,drawWall,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,floor,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,planks,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,drawPlayer,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,drawMonster,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,drawNpc,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,drawCompanion,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,drawTigerFace,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,shadow,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,healthBar,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,glyph,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,drawFire,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,drawTrap,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,drawItem,12,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TileRenderer.java,fill,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TitleScreen.java,root,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TitleScreen.java,keyPressed,15,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TitleScreen.java,keyTyped,10,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TitleScreen.java,choose,9,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TitleScreen.java,draw,13,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TitleScreen.java,mainLayoutHeight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TitleScreen.java,storyColumn,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TitleScreen.java,storyLines,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TitleScreen.java,wrap,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TitleScreen.java,drawFrame,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TitleScreen.java,drawStats,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TitleScreen.java,drawAchievements,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\ui,TitleScreen.java,drawScores,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,SeedDeriver.java,SeedDeriver,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,SeedDeriver.java,derive,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,SeedDeriver.java,rngFor,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,SplitMixRng.java,SplitMixRng,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,SplitMixRng.java,nextLong,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,SplitMixRng.java,nextInt,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,SplitMixRng.java,nextDouble,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,SplitMixRng.java,state,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,SplitMixRng.java,setState,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,SplitMixRng.java,mix,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,WeightedTable.java,add,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,WeightedTable.java,pick,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,WeightedTable.java,without,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,WeightedTable.java,weightOf,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,WeightedTable.java,totalWeight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,WeightedTable.java,isEmpty,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\util,WeightedTable.java,items,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Direction.java,dx,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Direction.java,dy,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Direction.java,isDiagonal,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Direction.java,opposite,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Direction.java,clockwise,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Direction.java,counterClockwise,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Direction.java,fromDelta,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Direction.java,toward,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,FieldOfView.java,FieldOfView,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,FieldOfView.java,compute,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,FieldOfView.java,canSee,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,Floor,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,width,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,height,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,depth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,name,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,isInBounds,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,isInterior,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,terrainAt,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,setTerrain,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,fill,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,fillRect,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,isPassable,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,blocksSight,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,canStep,7,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,isVisible,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,isExplored,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,updateVisibility,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,revealAll,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,openTileCount,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,exploredOpenTileCount,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,entrance,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,setEntrance,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,exit,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,setExit,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,positionsOf,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,count,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,rooms,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,addRoom,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,roomAt,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,roomWithRole,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,zone,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,passablePositions,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Floor.java,checkBounds,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,FloorParser.java,FloorParser,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,FloorParser.java,parse,13,Medium
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,LineOfSight.java,LineOfSight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,LineOfSight.java,line,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,LineOfSight.java,isClear,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,LineOfSight.java,trajectory,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Pathfinder.java,Pathfinder,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Pathfinder.java,findPath,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Pathfinder.java,distanceMap,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Pathfinder.java,reachableFrom,6,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Pathfinder.java,rebuild,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Pathfinder.java,Node,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Position.java,Position,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,Room,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,id,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,left,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,top,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,right,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,bottom,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,width,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,height,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,area,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,center,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,contains,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,isOnWall,8,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,outwardFrom,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,intersects,4,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,interior,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,wallPositions,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,role,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,setRole,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,type,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,setType,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,doorways,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,addDoorway,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,openings,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,setOpenings,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,isDeadEnd,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,connections,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,connectTo,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Room.java,toString,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Terrain.java,symbol,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Terrain.java,displaySymbol,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Terrain.java,isPassable,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Terrain.java,blocksSight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Terrain.java,isSolid,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Terrain.java,isDoor,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Terrain.java,description,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Terrain.java,appearance,2,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Terrain.java,isTraversable,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Terrain.java,fromSymbol,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Trap.java,displayName,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Trap.java,color,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Trap.java,Trap,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Trap.java,type,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Trap.java,isHidden,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Trap.java,reveal,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,forDepth,5,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,floorName,3,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,title,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,firstDepth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,lastDepth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,isGenerated,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,width,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,height,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,minRooms,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,maxRooms,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,minRoomWidth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,maxRoomWidth,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,minRoomHeight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,maxRoomHeight,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,doorPercent,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,loopPercent,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,vaultPercent,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,secretPercent,1,Low
+c:\Users\dilan\Desktop\HallsOf7800\src\main\java\edu\towson\cosc442\halls7800\world,Zone.java,roomTypes,2,Low

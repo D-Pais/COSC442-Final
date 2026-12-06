@@ -70,10 +70,7 @@ public final class MonsterAi {
             session.killMonster(monster, null);
             return cost;
         }
-        if (monster.type().has(MonsterTrait.REGENERATES) && monster.hp() < monster.maxHp()
-                && rng.percent(REGEN_PERCENT)) {
-            monster.heal(1);
-        }
+        regenerateIfNeeded(monster, rng);
         if (monster.type().has(MonsterTrait.STATIONARY)) {
             return cost;
         }
@@ -86,54 +83,79 @@ public final class MonsterAi {
 
         Player player = session.player();
         boolean seesPlayer = canSee(monster, player, floor);
+        takeStateTurn(monster, session, rng, player, seesPlayer);
+        return cost;
+    }
+
+    private static void regenerateIfNeeded(Monster monster, Rng rng) {
+        if (monster.type().has(MonsterTrait.REGENERATES) && monster.hp() < monster.maxHp()
+                && rng.percent(REGEN_PERCENT)) {
+            monster.heal(1);
+        }
+    }
+
+    private static void takeStateTurn(
+            Monster monster, GameSession session, Rng rng, Player player, boolean seesPlayer) {
         switch (monster.state()) {
-            case SLEEPING -> {
-                if (seesPlayer && wakes(monster, player, rng)) {
-                    monster.setState(Monster.State.HUNTING);
-                    monster.setLastKnownPlayerPosition(player.position());
-                    session.messageIfVisible(monster.position(), monster.subject() + " " + monster.verb("notice") + " you!");
-                    if (monster.isBoss()) {
-                        session.signal(GameEvent.Type.BOSS_AWAKENED, monster.position());
-                    }
-                }
-            }
-            case WANDERING -> {
-                if (seesPlayer) {
-                    monster.setState(Monster.State.HUNTING);
-                    monster.setLastKnownPlayerPosition(player.position());
-                    hunt(monster, session, rng, true);
-                } else {
-                    wander(monster, session, rng);
-                }
-            }
-            case HUNTING -> {
-                if (seesPlayer) {
-                    monster.setLastKnownPlayerPosition(player.position());
-                }
-                if (shouldFlee(monster)) {
-                    monster.setState(Monster.State.FLEEING);
-                    session.messageIfVisible(monster.position(), monster.subject() + " " + monster.verb("turn") + " to flee!");
-                    flee(monster, session, rng);
-                } else {
-                    hunt(monster, session, rng, seesPlayer);
-                }
-            }
-            case FLEEING -> {
-                monster.countFleeingTurn();
-                int hpPercent = monster.hp() * 100 / monster.maxHp();
-                if (monster.fearTurns() > 0) {
-                    monster.countDownFear();
-                    flee(monster, session, rng);
-                } else if (hpPercent >= RECOVER_HP_PERCENT || monster.turnsFleeing() > MAX_FLEE_TURNS) {
-                    monster.setState(Monster.State.HUNTING);
-                    hunt(monster, session, rng, seesPlayer);
-                } else {
-                    flee(monster, session, rng);
-                }
-            }
+            case SLEEPING -> handleSleeping(monster, session, rng, player, seesPlayer);
+            case WANDERING -> handleWandering(monster, session, rng, seesPlayer, player);
+            case HUNTING -> handleHunting(monster, session, rng, player, seesPlayer);
+            case FLEEING -> handleFleeing(monster, session, rng, seesPlayer);
             default -> throw new IllegalStateException("Unknown state " + monster.state());
         }
-        return cost;
+    }
+
+    private static void handleSleeping(
+            Monster monster, GameSession session, Rng rng, Player player, boolean seesPlayer) {
+        if (!seesPlayer || !wakes(monster, player, rng)) {
+            return;
+        }
+        monster.setState(Monster.State.HUNTING);
+        monster.setLastKnownPlayerPosition(player.position());
+        session.messageIfVisible(monster.position(), monster.subject() + " " + monster.verb("notice") + " you!");
+        if (monster.isBoss()) {
+            session.signal(GameEvent.Type.BOSS_AWAKENED, monster.position());
+        }
+    }
+
+    private static void handleWandering(
+            Monster monster, GameSession session, Rng rng, boolean seesPlayer, Player player) {
+        if (!seesPlayer) {
+            wander(monster, session, rng);
+            return;
+        }
+        monster.setState(Monster.State.HUNTING);
+        monster.setLastKnownPlayerPosition(player.position());
+        hunt(monster, session, rng, true);
+    }
+
+    private static void handleHunting(
+            Monster monster, GameSession session, Rng rng, Player player, boolean seesPlayer) {
+        if (seesPlayer) {
+            monster.setLastKnownPlayerPosition(player.position());
+        }
+        if (shouldFlee(monster)) {
+            monster.setState(Monster.State.FLEEING);
+            session.messageIfVisible(monster.position(), monster.subject() + " " + monster.verb("turn") + " to flee!");
+            flee(monster, session, rng);
+            return;
+        }
+        hunt(monster, session, rng, seesPlayer);
+    }
+
+    private static void handleFleeing(
+            Monster monster, GameSession session, Rng rng, boolean seesPlayer) {
+        monster.countFleeingTurn();
+        int hpPercent = monster.hp() * 100 / monster.maxHp();
+        if (monster.fearTurns() > 0) {
+            monster.countDownFear();
+            flee(monster, session, rng);
+        } else if (hpPercent >= RECOVER_HP_PERCENT || monster.turnsFleeing() > MAX_FLEE_TURNS) {
+            monster.setState(Monster.State.HUNTING);
+            hunt(monster, session, rng, seesPlayer);
+        } else {
+            flee(monster, session, rng);
+        }
     }
 
     /**
