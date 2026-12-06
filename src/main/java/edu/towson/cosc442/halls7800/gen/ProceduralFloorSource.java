@@ -11,18 +11,20 @@ import edu.towson.cosc442.halls7800.util.SplitMixRng;
 import edu.towson.cosc442.halls7800.world.Floor;
 import edu.towson.cosc442.halls7800.world.FloorParser;
 import edu.towson.cosc442.halls7800.world.Zone;
+import java.util.Objects;
 
 /**
  * The standard dungeon: the hand-drawn Atrium at depth 0, generated floors from depth 1 to 9,
  * and the hand-drawn Sanctum at depth 10.
  *
- * <p>Each generated floor's seed is derived from the run seed and the depth, so a floor is the
- * same whenever it is first visited, regardless of what happened on earlier floors.
+ * <p>Each generated floor's random streams are derived from the run seed and the depth. Its
+ * population uses the current difficulty; changing difficulty does not alter floors already
+ * created by the session.
  */
 public class ProceduralFloorSource implements FloorSource {
 
     private final long runSeed;
-    private final Difficulty difficulty;
+    private Difficulty difficulty;
     private final DungeonGenerator generator = new DungeonGenerator();
     private final MonsterPopulator populator = new MonsterPopulator();
     private final LootPlacer lootPlacer = new LootPlacer();
@@ -41,7 +43,7 @@ public class ProceduralFloorSource implements FloorSource {
      */
     public ProceduralFloorSource(long runSeed, Difficulty difficulty) {
         this.runSeed = runSeed;
-        this.difficulty = difficulty;
+        this.difficulty = Objects.requireNonNull(difficulty, "difficulty");
     }
 
     @Override
@@ -109,6 +111,11 @@ public class ProceduralFloorSource implements FloorSource {
     @Override
     public int deepestDepth() {
         return GameRules.FINAL_DEPTH;
+    }
+
+    @Override
+    public void updateDifficulty(Difficulty difficulty) {
+        this.difficulty = Objects.requireNonNull(difficulty, "difficulty");
     }
 
     /** @return the run seed */

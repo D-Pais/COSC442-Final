@@ -7,7 +7,8 @@ import java.util.List;
 import java.util.Objects;
 
 /**
- * Everything needed to recreate a run: the seed, difficulty, player name, and every action taken.
+ * Everything needed to recreate a run: the seed, starting difficulty, starting player name, and
+ * every action taken.
  * A saved game is a run record; so is a bug-report replay.
  *
  * <p>Text format (one item per line):
@@ -22,8 +23,8 @@ import java.util.Objects;
  * </pre>
  *
  * @param seed the run seed
- * @param difficulty the difficulty
- * @param playerName the adventurer's name
+ * @param difficulty the difficulty at the start of the run
+ * @param playerName the adventurer's name at the start of the run
  * @param actions the recorded action tokens, oldest first
  */
 public record RunRecord(long seed, Difficulty difficulty, String playerName, List<String> actions) {
@@ -49,7 +50,8 @@ public record RunRecord(long seed, Difficulty difficulty, String playerName, Lis
      * @return its record
      */
     public static RunRecord of(GameSession session) {
-        return new RunRecord(session.seed(), session.difficulty(), session.player().name(), session.recording());
+        return new RunRecord(session.seed(), session.startingDifficulty(), session.startingPlayerName(),
+                session.recording());
     }
 
     /** @return the record as text */

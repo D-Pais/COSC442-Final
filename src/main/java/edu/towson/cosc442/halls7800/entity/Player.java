@@ -13,6 +13,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.EnumSet;
 import java.util.List;
+import java.util.Objects;
 import java.util.Set;
 
 /**
@@ -74,6 +75,7 @@ public class Player extends Creature {
     private int kills;
     private int turnsSinceRegen;
     private int hungerTicks;
+    private String displayName;
 
     /**
      * @param name the adventurer's name
@@ -81,9 +83,24 @@ public class Player extends Creature {
      */
     public Player(String name, Position position) {
         super(name, position, STARTING_HP);
+        displayName = name;
         setBaseAccuracy(BASE_ACCURACY);
         setBaseEvasion(BASE_EVASION);
         setBaseArmor(0);
+    }
+
+    @Override
+    public String name() {
+        return displayName;
+    }
+
+    /**
+     * Changes the adventurer's display name.
+     *
+     * @param name the new name
+     */
+    public void setName(String name) {
+        displayName = Objects.requireNonNull(name, "name");
     }
 
     @Override

@@ -30,6 +30,16 @@ public interface FloorSource {
         return new FloorContents();
     }
 
+    /**
+     * Updates the difficulty used when creating future floors. Existing floors and their contents
+     * are owned by the session and are not changed. Sources with fixed layouts may leave this
+     * unchanged.
+     *
+     * @param difficulty the new difficulty
+     */
+    default void updateDifficulty(Difficulty difficulty) {
+    }
+
     /** @return the first message shown in a new run */
     default String welcomeMessage() {
         return "You stand in the Atrium of the Halls of 7800, deep beneath Towson University. "
