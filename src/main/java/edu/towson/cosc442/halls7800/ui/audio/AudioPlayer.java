@@ -24,6 +24,26 @@ public class AudioPlayer {
 
     private static final String PREF_MUSIC = "music";
     private static final String PREF_SFX = "sfx";
+    private static final Map<GameEvent.Type, Sound> EVENT_SOUNDS = Map.ofEntries(
+            Map.entry(GameEvent.Type.ATTACK_HIT, Sound.HIT),
+            Map.entry(GameEvent.Type.ATTACK_MISSED, Sound.MISS),
+            Map.entry(GameEvent.Type.PLAYER_HURT, Sound.HURT),
+            Map.entry(GameEvent.Type.CREATURE_DIED, Sound.MONSTER_DIES),
+            Map.entry(GameEvent.Type.BOSS_DEFEATED, Sound.BOSS_DIES),
+            Map.entry(GameEvent.Type.BOSS_AWAKENED, Sound.BOSS_ROAR),
+            Map.entry(GameEvent.Type.ITEM_PICKED_UP, Sound.PICKUP),
+            Map.entry(GameEvent.Type.GOLD_PICKED_UP, Sound.GOLD),
+            Map.entry(GameEvent.Type.POTION_DRUNK, Sound.POTION),
+            Map.entry(GameEvent.Type.SCROLL_READ, Sound.SCROLL),
+            Map.entry(GameEvent.Type.FOOD_EATEN, Sound.FOOD),
+            Map.entry(GameEvent.Type.ITEM_EQUIPPED, Sound.EQUIP),
+            Map.entry(GameEvent.Type.WAND_ZAPPED, Sound.ZAP),
+            Map.entry(GameEvent.Type.TRAP_TRIGGERED, Sound.TRAP),
+            Map.entry(GameEvent.Type.LEVEL_UP, Sound.LEVEL_UP),
+            Map.entry(GameEvent.Type.ACHIEVEMENT, Sound.ACHIEVEMENT),
+            Map.entry(GameEvent.Type.DOOR_CHANGED, Sound.DOOR),
+            Map.entry(GameEvent.Type.FLOOR_CHANGED, Sound.STAIRS),
+            Map.entry(GameEvent.Type.TALKED, Sound.TALK));
 
     private final Preferences prefs = Preferences.userRoot().node("edu/towson/cosc442/halls7800");
     private final Map<Tune, Clip> tuneClips = new EnumMap<>(Tune.class);
@@ -123,28 +143,10 @@ public class AudioPlayer {
      * @return the effect that goes with it, or {@code null} for none
      */
     static Sound soundFor(GameEvent event) {
-        return switch (event.type()) {
-            case ATTACK_HIT -> Sound.HIT;
-            case ATTACK_MISSED -> Sound.MISS;
-            case PLAYER_HURT -> Sound.HURT;
-            case CREATURE_DIED -> Sound.MONSTER_DIES;
-            case BOSS_DEFEATED -> Sound.BOSS_DIES;
-            case BOSS_AWAKENED -> Sound.BOSS_ROAR;
-            case ITEM_PICKED_UP -> Sound.PICKUP;
-            case GOLD_PICKED_UP -> Sound.GOLD;
-            case POTION_DRUNK -> Sound.POTION;
-            case SCROLL_READ -> Sound.SCROLL;
-            case FOOD_EATEN -> Sound.FOOD;
-            case ITEM_EQUIPPED -> Sound.EQUIP;
-            case WAND_ZAPPED -> Sound.ZAP;
-            case TRAP_TRIGGERED -> Sound.TRAP;
-            case LEVEL_UP -> Sound.LEVEL_UP;
-            case ACHIEVEMENT -> Sound.ACHIEVEMENT;
-            case DOOR_CHANGED -> Sound.DOOR;
-            case FLOOR_CHANGED -> Sound.STAIRS;
-            case TALKED -> "Zombie Kid".equals(event.message()) ? Sound.TURTLES : Sound.TALK;
-            default -> null;
-        };
+        if (event.type() == GameEvent.Type.TALKED && "Zombie Kid".equals(event.message())) {
+            return Sound.TURTLES;
+        }
+        return EVENT_SOUNDS.get(event.type());
     }
 
     /** Turns music on or off and remembers the choice. */
