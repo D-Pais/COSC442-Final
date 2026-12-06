@@ -27,6 +27,19 @@ class ScoreCalculatorTest {
                 ScoreCalculator.score(graduate) * 1);
     }
 
+    @Test
+    void scoreIncludesStatsAndDifficulty() {
+        FixedFloorSource source = new FixedFloorSource()
+                .add("Room", "#####", "#@..#", "#####");
+        GameSession freshman = new GameSession(2L, source, "A", Difficulty.FRESHMAN);
+        freshman.player().addExperience(10);
+        freshman.stats().addGoldCollected(100);
+        freshman.stats().recordBoss();
+
+        assertEquals(310,
+                ScoreCalculator.score(freshman));
+    }
+
     private static final class TutorialFloorSourceAdapter extends FixedFloorSource {
         private TutorialFloorSourceAdapter() {
             add("Tutorial", "#####", "#@..#", "#####");
