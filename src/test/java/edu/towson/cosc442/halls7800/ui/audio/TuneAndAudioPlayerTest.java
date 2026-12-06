@@ -2,6 +2,7 @@ package edu.towson.cosc442.halls7800.ui.audio;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import edu.towson.cosc442.halls7800.engine.GameEvent;
@@ -53,8 +54,12 @@ class TuneAndAudioPlayerTest {
                 new GameEvent(GameEvent.Type.POTION_DRUNK, null, new Position(1, 1), 1)));
         assertEquals(Sound.TRAP, AudioPlayer.soundFor(
                 new GameEvent(GameEvent.Type.TRAP_TRIGGERED, null, new Position(1, 1), 1)));
+        assertEquals(Sound.TALK, AudioPlayer.soundFor(
+                new GameEvent(GameEvent.Type.TALKED, "Shopkeeper", new Position(1, 1), 1)));
         assertEquals(Sound.TURTLES, AudioPlayer.soundFor(
                 new GameEvent(GameEvent.Type.TALKED, "Zombie Kid", new Position(1, 1), 1)));
+        assertNull(AudioPlayer.soundFor(
+                new GameEvent(GameEvent.Type.GAME_OVER, null, new Position(1, 1), 1)));
     }
 
     private static final class TutorialFloorSourceForTest
