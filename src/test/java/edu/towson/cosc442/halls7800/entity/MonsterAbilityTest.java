@@ -1,6 +1,7 @@
 package edu.towson.cosc442.halls7800.entity;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.Test;
 
@@ -34,13 +35,42 @@ class MonsterAbilityTest {
     @Test
     void thiefStealsGoldAndFlees() {
         GameSession game = session();
-        Monster thief = new Monster(MonsterType.NULL_POINTER_IMP,
+        Monster thief = new Monster(MonsterType.SESSION_HIJACKER,
                 new Position(2, 1), false);
         game.addMonster(thief);
         game.player().addGold(100);
         MonsterAbilities.afterHittingPlayer(game, thief,
                 new AttackResult(true, false, 1, 0, false, false, null));
-        assertEquals(100, game.player().gold());
+        assertEquals(85, game.player().gold());
+        assertEquals(15, thief.stolenGold());
+        assertEquals(Monster.State.FLEEING, thief.state());
+        assertEquals(MonsterAbilities.THIEF_FLEE_TURNS, thief.fearTurns());
+        MonsterAbilities.afterHittingPlayer(game, thief,
+                new AttackResult(true, false, 1, 0, false, false, null));
+        assertEquals(85, game.player().gold());
+    }
+
+    @Test
+    void woundedOozeSplitsItsHealthWithAnAlertedCopy() {
+        GameSession game = session();
+        Monster ooze = new Monster(MonsterType.MEMORY_LEAK_OOZE,
+                new Position(3, 1), false);
+        ooze.takeDamage(6);
+        game.addMonster(ooze);
+
+        MonsterAbilities.afterHit(game, ooze,
+                new AttackResult(true, false, 1, 0, false, false, null));
+
+        assertEquals(1, ooze.generation());
+        assertEquals(6, ooze.hp());
+        assertEquals(2, game.monsters().size());
+        Monster copy = game.monsters().stream().filter(monster -> monster != ooze)
+                .findFirst().orElseThrow();
+        assertEquals(6, copy.hp());
+        assertEquals(1, copy.generation());
+        assertEquals(Monster.State.HUNTING, copy.state());
+        assertEquals(game.player().position(), copy.lastKnownPlayerPosition());
+        assertTrue(copy.position().isAdjacentTo(ooze.position()));
     }
 
     @Test

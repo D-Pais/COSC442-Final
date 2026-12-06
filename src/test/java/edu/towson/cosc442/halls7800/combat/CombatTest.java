@@ -74,4 +74,22 @@ class CombatTest {
         assertTrue(result.inflicted() == null);
         assertFalse(player.effects().has(EffectType.POISONED));
     }
+
+    @Test
+    void killingMonsterRemovesItAndRecordsStats() {
+        GameSession game = session();
+        game.setRng(RandomStream.COMBAT, new ScriptedRng(0, 0, 0, 0));
+        Player player = game.player();
+        Monster goblin = new Monster(MonsterType.OFF_BY_ONE_GOBLIN,
+                new Position(2, 1), false);
+        goblin.takeDamage(goblin.hp() - 1);
+        game.addMonster(goblin);
+
+        AttackResult result = Combat.attack(game, player, goblin, false);
+
+        assertTrue(result.hit());
+        assertTrue(result.killed());
+        assertFalse(goblin.isAlive());
+        assertEquals(1, game.stats().totalKills());
+    }
 }
